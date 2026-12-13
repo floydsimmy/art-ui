@@ -4,4 +4,4 @@ The files in `data/` were generated on 13 December 2026 from [Macro 8d27174a72](
 
 The capture reorganizes the reference material into searchable records, extracts JSX, CSS and usage evidence, and resolves theme values. `files.jsonl` records the original paths and blob hashes. `offline.jsonl` preserves selected source texts and notices. The icon set includes original SVGs from `apps/web/src/components/icon/system`, including the inline notice for `regular/speaker-slash`. The PDF viewer stylesheet retains its Mozilla Foundation notice. See [Apache License 2.0](APACHE-LICENSE.txt). Respect upstream and third-party notices when using this material.
 
-The workflow notes and lookup scripts are Art UI additions. Art UI is independent of Macro and Vercel.
+Art UI’s original skill instructions, workflow notes and lookup scripts are licensed under the [GNU Affero General Public License version 3 only](MACRO-LICENSE.txt). Art UI is independent of Macro and Vercel.

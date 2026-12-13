@@ -18,7 +18,7 @@ This is a source capture. It does not establish visual equivalence across all sc
 
 ## Use the skill
 
-From a private checkout, place [skills/art-ui](skills/art-ui/SKILL.md) in your agent's skills directory. For Codex on macOS or Linux, run these commands from the repo root.
+From a local checkout, place [skills/art-ui](skills/art-ui/SKILL.md) in your agent's skills directory. For Codex on macOS or Linux, run these commands from the repo root.
 
 ```sh
 mkdir -p ~/.codex/skills
@@ -40,7 +40,7 @@ node skills/art-ui/scripts/lookup.mjs source apps/web/src/features/notifications
 
 ## Use the library
 
-With Git access to this private repository and Node 24, install from Git.
+With Node 24 installed, install Art UI from GitHub.
 
 ```sh
 npm install git+https://github.com/floydsimmy/art-ui.git
@@ -113,3 +113,7 @@ npm run capture -- /path/to/macro
 The first command compares the checked-in data byte for byte. The second rewrites the generated files. No checkout or external download is required to build from the checked-in data after installing dependencies.
 
 Run `npm ci` and `npm run check` with Google Chrome installed. The browser test uses the official UI SDK web renderer as a development fixture. It exercises names, agent actions, keyboard direction, pending state, theme isolation and touch. The package entry points are ESM with TypeScript declarations. [Source provenance](NOTICE.md) · [Version control](git.MD)
+
+## License
+
+Art UI’s original code, documentation and agent skill are licensed under the [GNU Affero General Public License version 3 only](LICENSE.txt) (`AGPL-3.0-only`). See the [source notices](NOTICE.md) and [skill notices](skills/art-ui/NOTICE.md) for Macro and third-party materials.

@@ -2,13 +2,14 @@
   "name": "art-ui",
   "version": "0.2.0",
   "private": true,
+  "license": "AGPL-3.0-only",
   "type": "module",
   "description": "Framework-independent UI foundations and an agent skill based on Macro and UI SDK.",
   "files": [
     "dist",
     "skills",
     "NOTICE.md",
-    "MACRO-LICENSE.txt",
+    "LICENSE.txt",
     "src",
     "scripts",
     "tsconfig.json"
