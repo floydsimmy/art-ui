@@ -1,0 +1,4 @@
+interface:
+  display_name: "Art UI"
+  short_description: "Build and review interfaces with Macro’s design rules"
+  default_prompt: "Use $art-ui to design a new workflow using Macro’s visual and interaction patterns."
