@@ -1,0 +1,49 @@
+/* Opt-in collection layout. The host owns the current view and focus. */
+@layer ui-sdk, art-ui;
+@layer art-ui {
+  :where([data-art-ui]) [data-art-workspace] {
+    container: art-workspace / inline-size;
+    min-inline-size: 0;
+  }
+
+  :where([data-art-ui]) [data-art-workspace] > [data-art-panes] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-inline-size: 0;
+  }
+
+  :where([data-art-ui]) [data-art-panes] > :is([data-art-collection], [data-art-record]) {
+    min-inline-size: 0;
+  }
+
+  :where([data-art-ui]) [data-art-panes]:not([data-art-record-open]) > [data-art-record] {
+    display: none;
+  }
+
+  @container art-workspace (inline-size > 720px) {
+    :where([data-art-ui]) [data-art-panes][data-art-record-open] {
+      grid-template-columns: minmax(0, 1fr) clamp(320px, calc(100% - 320px), var(--art-record-width, 420px));
+    }
+
+    :where([data-art-ui]) [data-art-panes][data-art-record-open] > [data-art-record] {
+      border-inline-start: 1px solid var(--art-edge);
+    }
+  }
+
+  @container art-workspace (inline-size <= 720px) {
+    :where([data-art-ui]) [data-art-panes][data-art-record-open] > [data-art-collection] {
+      display: none;
+    }
+  }
+
+  :where([data-art-ui]) [data-art-workspace] :is([data-art-bar="collection"], [data-art-bar="detail"]) {
+    justify-content: space-between;
+  }
+
+  :where([data-art-ui]) [data-art-workspace] [data-art-bar-group] {
+    display: flex;
+    align-items: center;
+    gap: var(--art-header-gap, 8px);
+    min-inline-size: 0;
+  }
+}

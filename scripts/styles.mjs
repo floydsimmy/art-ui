@@ -28,3 +28,4 @@ for (const [size, height] of Object.entries(controlHeights)) {
 
 blocks.push(await readFile("src/styles.css", "utf8"), await readFile("src/selection.css", "utf8"), "}");
 await writeFile("dist/styles.css", blocks.join("\n") + "\n");
+await writeFile("dist/workspace.css", await readFile("src/workspace.css", "utf8"));

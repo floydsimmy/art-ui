@@ -38,7 +38,8 @@
     "./behaviors": {
       "types": "./dist/behaviors.d.ts",
       "default": "./dist/behaviors.js"
-    }
+    },
+    "./workspace.css": "./dist/workspace.css"
   },
   "scripts": {
     "capture": "node scripts/capture.mjs",

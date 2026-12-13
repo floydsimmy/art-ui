@@ -66,6 +66,8 @@ views.destroy();
 
 Use the SDK's renderer in the consuming app. Its button, input, segmented control, checkbox, radio and switch parts receive scoped styles. Other exported behaviors are headless. Art UI ships no framework adapter. See [integration and roles](skills/art-ui/references/integration.md) for the APIs and slot conventions.
 
+The optional `art-ui/workspace.css` entry provides grouped headers and pane-width responsive collection and record layout. The [workspace guide](skills/art-ui/references/workspace.md) shows how to choose and compose a work surface before using those styles.
+
 ### Import only the evidence you use
 
 ```ts
