@@ -1,6 +1,6 @@
 # Choose the surface around the work
 
-When the brief names a product but leaves the landing view open, write down the operator, the decision they make repeatedly, and the data relation they need to see. Choose a leading surface that makes that relation visible with realistic content. Name up to two credible candidates and state what each makes easy to scan. Skip this comparison when the user already specified the view.
+Use these references after deciding that this job needs collection or record navigation. Keep the existing route when the user requests a scoped edit. For original work, derive the design from the material first using [original design](original-design.md). These four examples describe specific Macro interactions.
 
 | Question the surface answers | Candidate | Macro evidence |
 | --- | --- | --- |

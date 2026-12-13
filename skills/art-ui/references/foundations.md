@@ -1,4 +1,6 @@
-# Visual decisions
+# Macro visual reference
+
+These measurements and materials describe the upstream capture. For new Art UI work, follow the project constraints and the scoped SDK theme. Use the legacy treatments below only when the requested appearance calls for them.
 
 ## Typography and space
 

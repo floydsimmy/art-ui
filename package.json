@@ -1,18 +1,26 @@
 {
   "name": "art-ui",
-  "version": "0.2.0",
+  "version": "1.1.0",
   "private": true,
   "license": "AGPL-3.0-only",
   "type": "module",
-  "description": "Framework-independent UI foundations and an agent skill based on Macro and UI SDK.",
+  "description": "Art UI React components, headless behaviors, themes and agent tools",
   "files": [
     "dist",
-    "skills",
+    "skills/art-ui/data/*.json",
+    "skills/art-ui/NOTICE.md",
     "NOTICE.md",
     "LICENSE.txt",
+    "UI-SDK-LICENSE.txt",
     "src",
     "scripts",
-    "tsconfig.json"
+    "tsconfig.json",
+    "skills/art-ui/*LICENSE.txt",
+    "skills/art-ui/SKILL.md",
+    "skills/art-ui/agents",
+    "skills/art-ui/references",
+    "skills/art-ui/scripts",
+    "deploy"
   ],
   "exports": {
     ".": {
@@ -40,27 +48,196 @@
       "types": "./dist/behaviors.d.ts",
       "default": "./dist/behaviors.js"
     },
-    "./workspace.css": "./dist/workspace.css"
+    "./workspace.css": "./dist/workspace.css",
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    },
+    "./agent": {
+      "types": "./dist/agent.d.ts",
+      "default": "./dist/agent.js"
+    },
+    "./react/*": {
+      "types": "./dist/react/*.d.ts",
+      "default": "./dist/react/*.js"
+    },
+    "./react.css": "./dist/react.css",
+    "./react/input-otp": {
+      "types": "./dist/react/aliases.d.ts",
+      "default": "./dist/react/aliases.js"
+    },
+    "./react/context-menu": {
+      "types": "./dist/react/aliases.d.ts",
+      "default": "./dist/react/aliases.js"
+    },
+    "./react/dropdown-menu": {
+      "types": "./dist/react/aliases.d.ts",
+      "default": "./dist/react/aliases.js"
+    },
+    "./react/sheet": {
+      "types": "./dist/react/aliases.d.ts",
+      "default": "./dist/react/aliases.js"
+    },
+    "./react/sonner": {
+      "types": "./dist/react/aliases.d.ts",
+      "default": "./dist/react/aliases.js"
+    },
+    "./react/sidebar": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/breadcrumb": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/card": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/item": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/kbd": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/aspect-ratio": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/direction": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/table": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/chart": {
+      "types": "./dist/react/layout.d.ts",
+      "default": "./dist/react/layout.js"
+    },
+    "./react/badge": {
+      "types": "./dist/react/feedback.d.ts",
+      "default": "./dist/react/feedback.js"
+    },
+    "./react/marker": {
+      "types": "./dist/react/feedback.d.ts",
+      "default": "./dist/react/feedback.js"
+    },
+    "./react/alert": {
+      "types": "./dist/react/feedback.d.ts",
+      "default": "./dist/react/feedback.js"
+    },
+    "./react/empty": {
+      "types": "./dist/react/feedback.d.ts",
+      "default": "./dist/react/feedback.js"
+    },
+    "./react/skeleton": {
+      "types": "./dist/react/feedback.d.ts",
+      "default": "./dist/react/feedback.js"
+    },
+    "./react/spinner": {
+      "types": "./dist/react/feedback.d.ts",
+      "default": "./dist/react/feedback.js"
+    },
+    "./react/message": {
+      "types": "./dist/react/chat.d.ts",
+      "default": "./dist/react/chat.js"
+    },
+    "./react/message-scroller": {
+      "types": "./dist/react/chat.d.ts",
+      "default": "./dist/react/chat.js"
+    },
+    "./react/bubble": {
+      "types": "./dist/react/chat.d.ts",
+      "default": "./dist/react/chat.js"
+    },
+    "./react/attachment": {
+      "types": "./dist/react/chat.d.ts",
+      "default": "./dist/react/chat.js"
+    },
+    "./react/code-block": {
+      "types": "./dist/react/chat.d.ts",
+      "default": "./dist/react/chat.js"
+    },
+    "./react/trace": {
+      "types": "./dist/react/chat.d.ts",
+      "default": "./dist/react/chat.js"
+    },
+    "./react/questionnaire": {
+      "types": "./dist/react/chat.d.ts",
+      "default": "./dist/react/chat.js"
+    },
+    "./react/button-group": {
+      "types": "./dist/react/button.d.ts",
+      "default": "./dist/react/button.js"
+    },
+    "./react/native-select": {
+      "types": "./dist/react/field.d.ts",
+      "default": "./dist/react/field.js"
+    },
+    "./react/form": {
+      "types": "./dist/react/field.d.ts",
+      "default": "./dist/react/field.js"
+    },
+    "./react/input-group": {
+      "types": "./dist/react/input.d.ts",
+      "default": "./dist/react/input.js"
+    },
+    "./react/radio-group": {
+      "types": "./dist/react/radio.d.ts",
+      "default": "./dist/react/radio.js"
+    },
+    "./react/toggle-group": {
+      "types": "./dist/react/toggle.d.ts",
+      "default": "./dist/react/toggle.js"
+    },
+    "./design": {
+      "types": "./skills/art-ui/scripts/studio.d.mts",
+      "default": "./skills/art-ui/scripts/studio.mjs"
+    }
   },
   "scripts": {
     "capture": "node scripts/capture.mjs",
-    "build": "tsc && node scripts/styles.mjs",
+    "build": "tsc && node scripts/styles.mjs && node scripts/react-styles.mjs",
     "prepare": "npm run build",
     "test": "node --test tests/*.test.mjs",
-    "check": "npm run build && npm test"
+    "check": "npm run build && tsc -p gallery && npm test",
+    "gallery": "npm run build && node scripts/gallery.mjs",
+    "registry": "node skills/art-ui/scripts/registry.mjs",
+    "registry:init": "node skills/art-ui/scripts/registry.mjs init"
   },
   "dependencies": {
-    "@ui-sdk/core": "0.1.0-beta.25"
+    "@hugeicons/react": "1.1.11",
+    "@ui-sdk/core": "0.1.0-beta.25",
+    "@ui-sdk/react": "0.1.0-beta.25",
+    "pngjs": "7.0.0"
   },
   "devDependencies": {
     "@babel/parser": "7.29.19",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@ui-sdk/web": "0.1.0-beta.25",
     "colorjs.io": "0.5.2",
     "esbuild": "0.28.2",
     "playwright": "1.66.0",
     "postcss": "8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "ts-pattern": "5.9.0",
     "typescript": "7.0.2",
     "yaml": "2.9.1"
+  },
+  "peerDependencies": {
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "bin": {
+    "art-ui-design": "skills/art-ui/scripts/design.mjs"
   }
 }

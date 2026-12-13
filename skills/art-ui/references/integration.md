@@ -1,3 +1,9 @@
+# React 19 and Next.js
+
+Import `art-ui/react.css` once at the app root. Mount `ArtProvider` with a light or dark theme and optional tokens. Use `ArtPortal` for external portal containers. In Next.js keep callbacks inside client components. Use the named exports from `art-ui/react` or a component subpath. Run `npm run gallery` from the repository to inspect the exact composition, event types and live actions. Use one primary Button per screen. Keep label and trigger parts with their owning controls.
+
+Create `createAgent()` from `art-ui/agent` before mounting. Inspect its snapshot for names, state and allowed actions. Verify changes in application state and equivalent keyboard flows. Keep authorization and confirmations in the consuming application. Render each run through `Trace` with its current status, including running. Supply streaming text through Message children and host-owned callbacks for approvals, retries and Questionnaire answers.
+
 # Using the framework-independent package
 
 Import `art-ui/styles.css` once. Set `data-art-ui="light"` or `data-art-ui="dark"` on the owning root, including the portal host if it renders outside. Matching controls inside that root consume UI SDK slot and state attributes. Let the SDK set those attributes itself. Components outside the root keep their own styles.

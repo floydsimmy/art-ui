@@ -1,0 +1,23 @@
+body { margin: 0; }
+.gallery { display: grid; grid-template-columns: 248px minmax(0,1fr); min-height: 100dvh; }
+.gallery > nav { border-right: 1px solid var(--ui-border); position: sticky; top: 0; height: 100dvh; display: flex; flex-direction: column; gap: 12px; padding: 0 18px; }
+.gallery > nav > div { overflow: auto; padding: 4px; }
+.gallery > nav a { display: block; text-decoration: none; padding: 6px 10px; border-radius: 8px; }
+.gallery > nav a:is(:hover,[aria-current]) { background: var(--ui-muted); }
+.gallery > main { margin: 0 auto; width: min(780px,90%); padding-block: 32px; min-width: 0; }
+.gallery > main > header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.gallery h1 { font-size: 26px; }
+.gallery h2 { font-size: 18px; }
+.preview { padding: 40px 4px; margin: 24px 0; border-block: 1px solid var(--ui-border); }
+.api { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+@media(max-width:720px) {
+  .gallery { display: block; }
+  .gallery > nav { position: static; height: auto; border: 0; }
+  .gallery > nav > div { display: flex; }
+  .gallery > main { padding-top: 0; }
+}
+.gallery > nav input { flex-shrink: 0; }
+.gallery > main > pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.api h3 { margin: 24px 0 8px; font-size: 16px; }
+.api p { margin: 0; border-bottom: 1px solid var(--ui-border); padding: 10px 0; }
+.api code { background: var(--ui-muted); padding: 1px 4px; border-radius: 8px; }
