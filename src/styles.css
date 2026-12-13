@@ -1,4 +1,6 @@
 [data-art-ui] {
+  --art-icon-regular: 2;
+  --art-icon-bold: 2.3;
   --art-font: -apple-system, BlinkMacSystemFont, "Inter Variable", Roboto, "Helvetica Neue", Arial, sans-serif;
   --art-control-radius: 9999px;
   --art-field-radius: var(--art-control-radius);
@@ -9,6 +11,19 @@
   font: 400 0.875rem/1.25rem var(--art-font);
   color: var(--art-ink);
   background: var(--art-surface);
+}
+
+[data-art-ui="light"] {
+  --art-icon-regular: 1.7;
+  --art-icon-bold: 2;
+}
+
+:where([data-art-ui]) svg[data-macro-icon][stroke-width="2"] {
+  stroke-width: var(--art-icon-regular);
+}
+
+:where([data-art-ui]) svg[data-macro-icon][stroke-width="2.3"] {
+  stroke-width: var(--art-icon-bold);
 }
 
 :where([data-art-ui]) [data-art-depth] {
@@ -98,7 +113,7 @@
 
 :where([data-art-ui]) [data-slot="button"][data-art-variant="accent"] {
   background: var(--art-accent);
-  color: white;
+  color: var(--art-accent-ink);
 }
 
 :where([data-art-ui]) [data-slot="button"][data-art-variant="secondary"] {

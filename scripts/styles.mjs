@@ -1,10 +1,12 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { controlHeights, palettes, themeVariables } from "../dist/index.js";
+import { controlHeights } from "../dist/index.js";
+import { presetVariables, themePresets } from "../dist/themes.js";
 
 const blocks = ["@layer ui-sdk, art-ui;", "@layer art-ui {"];
-for (const theme of Object.keys(palettes)) {
-  blocks.push(`[data-art-ui="${theme}"] {`, `  color-scheme: ${theme};`);
-  for (const [key, value] of Object.entries(themeVariables(theme))) {
+for (const { name, mode } of themePresets) {
+  const preset = name === "Macro Light" || name === "Macro Dark" ? "" : `[data-art-preset="${name}"]`;
+  blocks.push(`[data-art-ui="${mode}"]${preset} {`, `  color-scheme: ${mode};`);
+  for (const [key, value] of Object.entries(presetVariables(name))) {
     blocks.push(`  ${key}: ${value};`);
   }
   blocks.push("}");
@@ -24,5 +26,5 @@ for (const [size, height] of Object.entries(controlHeights)) {
   blocks.push(`[data-art-size="${size}"] { --art-height: ${height / 16}rem; }`);
 }
 
-blocks.push(await readFile("src/styles.css", "utf8"), "}");
+blocks.push(await readFile("src/styles.css", "utf8"), await readFile("src/selection.css", "utf8"), "}");
 await writeFile("dist/styles.css", blocks.join("\n") + "\n");

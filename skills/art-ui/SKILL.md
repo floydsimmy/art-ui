@@ -7,6 +7,12 @@ description: Use for designing, implementing, extending, or reviewing interfaces
 
 Start with Macro's public baseline at [8d27174a72](https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/apps/web/docs/design-system-reference.md). Keep the user's domain, terminology, data and task. Apply explicit user customizations only to their stated scope. A radius preference for one product, for example, changes neither the package defaults nor a second product. Do not silently blend in an unrelated design system. Respect active project instructions and flag unresolved conflicts before committing to a different design.
 
+## Use the captured system
+
+Read [lookup instructions](references/lookup.md). From this skill's directory run `node scripts/lookup.mjs summary` to discover names. Read only the relevant records. Use [interaction patterns](references/patterns.md) to find examples spanning navigation, data, editing, commands, agent permissions, scheduling, motion and mobile alternatives.
+
+For a component, inspect `component`, then a matching `demo` or shared `source`. For a workflow, inspect `feature`, `view` and `uses`. Check `rules`, the owning implementation, and tests for exceptions. For appearance, use `styles`, `preset` and `icons`. If the gallery lacks an entry, search `paths` for the implementation or tests. Look beyond static metadata before making claims about runtime behavior. Keep project-specific overrides separate from this baseline.
+
 ## Work from the user's task
 
 1. Identify the object, current location, action the person came for, next destination and way back. Trace the same flow in the closest Macro reference. For each consequential choice distinguish an explicit rule, behavior observed in a particular feature, or a new application of the pattern.

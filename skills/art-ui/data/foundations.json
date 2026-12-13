@@ -1,0 +1,6437 @@
+[
+  {
+    "path": "apps/web/src/index.css",
+    "line": 17,
+    "name": "@property --safe-bottom",
+    "context": [],
+    "value": "@property --safe-bottom { syntax: \"<length>\"; inherits: true; initial-value: 0px; }"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 18,
+    "name": "@property --safe-right",
+    "context": [],
+    "value": "@property --safe-right  { syntax: \"<length>\"; inherits: true; initial-value: 0px; }"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 19,
+    "name": "@property --safe-left",
+    "context": [],
+    "value": "@property --safe-left   { syntax: \"<length>\"; inherits: true; initial-value: 0px; }"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 20,
+    "name": "@property --safe-top",
+    "context": [],
+    "value": "@property --safe-top    { syntax: \"<length>\"; inherits: true; initial-value: 0px; }"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 21,
+    "name": "@property --app-border-width",
+    "context": [],
+    "value": "@property --app-border-width { syntax: \"<length>\"; inherits: true; initial-value: 1px; }"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 22,
+    "name": "@property --app-ring-width",
+    "context": [],
+    "value": "@property --app-ring-width   { syntax: \"<length>\"; inherits: true; initial-value: 0.5px; }"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 25,
+    "name": "--app-border-width",
+    "context": [
+      ":root"
+    ],
+    "value": "1px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 26,
+    "name": "--app-ring-width",
+    "context": [
+      ":root"
+    ],
+    "value": "0.5px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 30,
+    "name": "--sidebar-gutter",
+    "context": [
+      ":root"
+    ],
+    "value": "0.5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 31,
+    "name": "--sidebar-item-inset",
+    "context": [
+      ":root"
+    ],
+    "value": "0.5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 32,
+    "name": "--sidebar-icon-slot",
+    "context": [
+      ":root"
+    ],
+    "value": "1.25rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 33,
+    "name": "--sidebar-icon-size",
+    "context": [
+      ":root"
+    ],
+    "value": "1rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 34,
+    "name": "--sidebar-control-size",
+    "context": [
+      ":root"
+    ],
+    "value": "1.5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 35,
+    "name": "--sidebar-row-height",
+    "context": [
+      ":root"
+    ],
+    "value": "2rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 36,
+    "name": "--sidebar-row-gap",
+    "context": [
+      ":root"
+    ],
+    "value": "0.125rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 37,
+    "name": "--sidebar-label-gap",
+    "context": [
+      ":root"
+    ],
+    "value": "0.375rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 38,
+    "name": "--sidebar-section-gap",
+    "context": [
+      ":root"
+    ],
+    "value": "1.5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 39,
+    "name": "--sidebar-section-content-gap",
+    "context": [
+      ":root"
+    ],
+    "value": "0.25rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 40,
+    "name": "--sidebar-content-inset",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--sidebar-gutter) + var(--sidebar-item-inset))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 41,
+    "name": "--sidebar-local-rail",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--sidebar-item-inset) + var(--sidebar-icon-slot) / 2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 42,
+    "name": "--sidebar-control-overhang",
+    "context": [
+      ":root"
+    ],
+    "value": "calc((var(--sidebar-icon-slot) - var(--sidebar-control-size)) / 2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 43,
+    "name": "--sidebar-action-inset",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--sidebar-item-inset) + var(--sidebar-control-overhang))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 44,
+    "name": "--sidebar-header-action-inset",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--sidebar-gutter) + var(--sidebar-action-inset))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 47,
+    "name": "--skeleton-duration",
+    "context": [
+      ":root"
+    ],
+    "value": "1.4s"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 48,
+    "name": "--skeleton-delay",
+    "context": [
+      ":root"
+    ],
+    "value": "150ms"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 49,
+    "name": "--skeleton-fade",
+    "context": [
+      ":root"
+    ],
+    "value": "150ms"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 52,
+    "name": "--safe-bottom",
+    "context": [
+      ":root"
+    ],
+    "value": "max(env(safe-area-inset-bottom, 0px), var(--tauri-inset-bottom, 0px))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 53,
+    "name": "--safe-right",
+    "context": [
+      ":root"
+    ],
+    "value": "max(env(safe-area-inset-right, 0px), var(--tauri-inset-right, 0px))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 54,
+    "name": "--safe-left",
+    "context": [
+      ":root"
+    ],
+    "value": "max(env(safe-area-inset-left, 0px), var(--tauri-inset-left, 0px))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 55,
+    "name": "--safe-top",
+    "context": [
+      ":root"
+    ],
+    "value": "max(env(safe-area-inset-top, 0px), var(--tauri-inset-top, 0px))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 63,
+    "name": "--mobile-chrome-gutter",
+    "context": [
+      ":root"
+    ],
+    "value": "12px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 66,
+    "name": "--mobile-chrome-gap",
+    "context": [
+      ":root"
+    ],
+    "value": "12px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 69,
+    "name": "--mobile-chrome-button-size",
+    "context": [
+      ":root"
+    ],
+    "value": "46px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 71,
+    "name": "--mobile-chrome-icon-size",
+    "context": [
+      ":root"
+    ],
+    "value": "27px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 74,
+    "name": "--left-of-connector",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--message-padding-x) + var(--user-icon-width) * 0.5)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 75,
+    "name": "--left-of-user-icon",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--left-of-connector) - var(--user-icon-width) * 0.5)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 76,
+    "name": "--regular-message-padding-t",
+    "context": [
+      ":root"
+    ],
+    "value": ".625rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 77,
+    "name": "--message-padding-x",
+    "context": [
+      ":root"
+    ],
+    "value": ".5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 78,
+    "name": "--thread-padding-y",
+    "context": [
+      ":root"
+    ],
+    "value": ".5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 79,
+    "name": "--user-icon-width",
+    "context": [
+      ":root"
+    ],
+    "value": "32px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 80,
+    "name": "--thread-shift",
+    "context": [
+      ":root"
+    ],
+    "value": "32px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 81,
+    "name": "--channel-rail-width",
+    "context": [
+      ":root"
+    ],
+    "value": "1px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 82,
+    "name": "--channel-rail-clearance",
+    "context": [
+      ":root"
+    ],
+    "value": ".5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 83,
+    "name": "--left-of-channel-rail",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--left-of-connector) - var(--channel-rail-width) / 2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 84,
+    "name": "--channel-rail-center",
+    "context": [
+      ":root"
+    ],
+    "value": "calc(var(--left-of-channel-rail) + var(--channel-rail-width) / 2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 87,
+    "name": "--layer-surface",
+    "context": [
+      ":root"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 88,
+    "name": "--layer-inset",
+    "context": [
+      ":root"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 111,
+    "name": "@utility selection-root",
+    "context": [],
+    "value": "@utility selection-root {\n  &::selection,\n  & ::selection {\n    background-color: oklch(from var(--color-ink) l c h / 0.1);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 120,
+    "name": "--app-border-width",
+    "context": [
+      "html[data-platform='ios'],\nbody.tauri-ios"
+    ],
+    "value": "1px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 121,
+    "name": "--app-ring-width",
+    "context": [
+      "html[data-platform='ios'],\nbody.tauri-ios"
+    ],
+    "value": "1px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 126,
+    "name": "--app-border-width",
+    "context": [
+      "@supports (-webkit-touch-callout: none)",
+      "html"
+    ],
+    "value": "1px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 127,
+    "name": "--app-ring-width",
+    "context": [
+      "@supports (-webkit-touch-callout: none)",
+      "html"
+    ],
+    "value": "1px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 134,
+    "name": "--color-surface",
+    "context": [
+      "[data-layer]"
+    ],
+    "value": "var(--theme-surface, var(--layer-surface))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 135,
+    "name": "--color-inset",
+    "context": [
+      "[data-layer]"
+    ],
+    "value": "var(--theme-inset, var(--layer-inset))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 139,
+    "name": "--layer-surface",
+    "context": [
+      "[data-layer][data-depth='0']"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 140,
+    "name": "--layer-inset",
+    "context": [
+      "[data-layer][data-depth='0']"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 144,
+    "name": "--layer-surface",
+    "context": [
+      "[data-layer][data-depth='1']"
+    ],
+    "value": "var(--color-surface-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 145,
+    "name": "--layer-inset",
+    "context": [
+      "[data-layer][data-depth='1']"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 149,
+    "name": "--layer-surface",
+    "context": [
+      "[data-layer][data-depth='2']"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 150,
+    "name": "--layer-inset",
+    "context": [
+      "[data-layer][data-depth='2']"
+    ],
+    "value": "var(--color-surface-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 154,
+    "name": "--layer-surface",
+    "context": [
+      "[data-layer][data-depth='3']"
+    ],
+    "value": "var(--color-surface-3)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 155,
+    "name": "--layer-inset",
+    "context": [
+      "[data-layer][data-depth='3']"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 159,
+    "name": "--layer-surface",
+    "context": [
+      "[data-layer][data-depth='4']"
+    ],
+    "value": "var(--color-surface-4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 160,
+    "name": "--layer-inset",
+    "context": [
+      "[data-layer][data-depth='4']"
+    ],
+    "value": "var(--color-surface-3)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 166,
+    "name": "--invert-surface",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 167,
+    "name": "--invert-ink",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-page)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 168,
+    "name": "--invert-accent",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 169,
+    "name": "--invert-red",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-red)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 170,
+    "name": "--invert-orange",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-orange)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 171,
+    "name": "--invert-amber",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-amber)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 172,
+    "name": "--invert-yellow",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 173,
+    "name": "--invert-lime",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-lime)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 174,
+    "name": "--invert-green",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-green)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 175,
+    "name": "--invert-teal",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-teal)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 176,
+    "name": "--invert-cyan",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-cyan)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 177,
+    "name": "--invert-blue",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 178,
+    "name": "--invert-violet",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 179,
+    "name": "--invert-purple",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-purple)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 180,
+    "name": "--invert-pink",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-pink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 181,
+    "name": "--invert-link",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-link)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 182,
+    "name": "--invert-link-hover",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-link-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 183,
+    "name": "--invert-link-visited",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-link-visited)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 184,
+    "name": "--invert-success",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-success)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 185,
+    "name": "--invert-warning",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-warning)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 186,
+    "name": "--invert-failure",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-failure)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 187,
+    "name": "--invert-priority-urgent",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-priority-urgent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 188,
+    "name": "--invert-task-status-not-started",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-task-status-not-started)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 189,
+    "name": "--invert-task-status-in-progress",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-task-status-in-progress)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 190,
+    "name": "--invert-task-status-in-review",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-task-status-in-review)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 191,
+    "name": "--invert-task-status-completed",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-task-status-completed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 192,
+    "name": "--invert-task-status-canceled",
+    "context": [
+      "[data-invert-source]"
+    ],
+    "value": "var(--color-task-status-canceled)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 198,
+    "name": "--invert-palette-target",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "oklch(from var(--invert-ink) clamp(0.3, l, 0.85) none none)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 199,
+    "name": "--color-accent",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-accent) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 200,
+    "name": "--color-red",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-red) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 201,
+    "name": "--color-orange",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-orange) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 202,
+    "name": "--color-amber",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-amber) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 203,
+    "name": "--color-yellow",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-yellow) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 204,
+    "name": "--color-lime",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-lime) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 205,
+    "name": "--color-green",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-green) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 206,
+    "name": "--color-teal",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-teal) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 207,
+    "name": "--color-cyan",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-cyan) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 208,
+    "name": "--color-blue",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-blue) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 209,
+    "name": "--color-violet",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-violet) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 210,
+    "name": "--color-purple",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-purple) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 211,
+    "name": "--color-pink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-pink) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 212,
+    "name": "--color-link",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-link) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 213,
+    "name": "--color-link-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-link-hover) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 214,
+    "name": "--color-link-visited",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-link-visited) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 215,
+    "name": "--color-success",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-success) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 216,
+    "name": "--color-warning",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-warning) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 217,
+    "name": "--color-failure",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-failure) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 218,
+    "name": "--color-priority-urgent",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-priority-urgent) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 219,
+    "name": "--color-task-status-not-started",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-task-status-not-started) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 220,
+    "name": "--color-task-status-in-progress",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-task-status-in-progress) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 221,
+    "name": "--color-task-status-in-review",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-task-status-in-review) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 222,
+    "name": "--color-task-status-completed",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-task-status-completed) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 223,
+    "name": "--color-task-status-canceled",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-task-status-canceled) 20%, var(--invert-palette-target))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 224,
+    "name": "--color-accent-contrast",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--invert-surface)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 225,
+    "name": "--color-accent-contrast-muted",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "oklch(from var(--color-accent-contrast) l c h / 0.7)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 226,
+    "name": "--theme-surface",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "initial"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 227,
+    "name": "--theme-inset",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "initial"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 228,
+    "name": "--theme-panel",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "initial"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 229,
+    "name": "--color-surface-0",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--invert-surface)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 230,
+    "name": "--color-surface-1",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-surface) 96%, var(--invert-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 231,
+    "name": "--color-surface-2",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-surface) 92%, var(--invert-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 232,
+    "name": "--color-surface-3",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-surface) 88%, var(--invert-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 233,
+    "name": "--color-surface-4",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-surface) 84%, var(--invert-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 234,
+    "name": "--color-content-0",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--invert-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 235,
+    "name": "--color-content-1",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-ink) 80%, var(--invert-surface))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 236,
+    "name": "--color-content-2",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-ink) 65%, var(--invert-surface))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 237,
+    "name": "--color-content-3",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-ink) 40%, var(--invert-surface))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 238,
+    "name": "--color-content-4",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--invert-ink) 55%, var(--invert-surface))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 239,
+    "name": "--color-edge",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 240,
+    "name": "--color-edge-muted",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-3)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 242,
+    "name": "--color-thread-rail",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-0) 90%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 243,
+    "name": "--color-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-content-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 244,
+    "name": "--color-ink-muted",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 245,
+    "name": "--color-ink-subtle",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-content-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 246,
+    "name": "--color-ink-disabled",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-content-3)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 247,
+    "name": "--color-ink-placeholder",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-content-4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 248,
+    "name": "--color-page",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 249,
+    "name": "--color-panel",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 250,
+    "name": "--color-dialog",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 251,
+    "name": "--color-menu",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 252,
+    "name": "--color-menu-glass",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-menu) 88%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 253,
+    "name": "--color-tooltip",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 254,
+    "name": "--color-toast",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 255,
+    "name": "--color-input",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "transparent"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 256,
+    "name": "--color-input-focus",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 257,
+    "name": "--color-message",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 258,
+    "name": "--color-composer",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 259,
+    "name": "--color-composer-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 260,
+    "name": "--color-composer-placeholder",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-ink-placeholder)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 261,
+    "name": "--color-composer-action",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 262,
+    "name": "--color-composer-action-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-panel)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 263,
+    "name": "--color-code-buffer",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in srgb, var(--color-surface-0) 60%, var(--color-surface-1))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 264,
+    "name": "--color-inline-code",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-ink) 5%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 265,
+    "name": "--color-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 3%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 266,
+    "name": "--color-active",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 6%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 267,
+    "name": "--color-chrome",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-3) 98%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 269,
+    "name": "--color-ink-extra-muted",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-ink-subtle)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 270,
+    "name": "--color-skeleton",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-ink) 10%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 271,
+    "name": "--color-skeleton-sweep",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-ink) 16%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 272,
+    "name": "--color-list-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 273,
+    "name": "--color-list-highlighted",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 274,
+    "name": "--color-selected",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 8%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 275,
+    "name": "--color-list-selected",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-selected)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 276,
+    "name": "--color-list-selected-highlighted",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 16%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 279,
+    "name": "--color-accent-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 8%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 280,
+    "name": "--color-accent-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 281,
+    "name": "--color-accent-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 283,
+    "name": "--color-red-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-red) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 284,
+    "name": "--color-red-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-red)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 285,
+    "name": "--color-red-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-red) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 286,
+    "name": "--color-orange-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-orange) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 287,
+    "name": "--color-orange-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-orange)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 288,
+    "name": "--color-orange-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-orange) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 289,
+    "name": "--color-amber-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-amber) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 292,
+    "name": "--color-amber-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-amber) 60%, var(--color-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 293,
+    "name": "--color-amber-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-amber) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 294,
+    "name": "--color-yellow-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-yellow) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 295,
+    "name": "--color-yellow-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 296,
+    "name": "--color-yellow-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-yellow) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 297,
+    "name": "--color-lime-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-lime) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 298,
+    "name": "--color-lime-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-lime)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 299,
+    "name": "--color-lime-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-lime) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 300,
+    "name": "--color-green-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-green) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 301,
+    "name": "--color-green-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-green)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 302,
+    "name": "--color-green-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-green) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 303,
+    "name": "--color-teal-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-teal) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 304,
+    "name": "--color-teal-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-teal)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 305,
+    "name": "--color-teal-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-teal) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 306,
+    "name": "--color-cyan-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-cyan) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 307,
+    "name": "--color-cyan-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-cyan)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 308,
+    "name": "--color-cyan-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-cyan) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 309,
+    "name": "--color-blue-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-blue) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 310,
+    "name": "--color-blue-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 311,
+    "name": "--color-blue-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-blue) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 312,
+    "name": "--color-violet-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-violet) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 313,
+    "name": "--color-violet-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 314,
+    "name": "--color-violet-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-violet) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 315,
+    "name": "--color-purple-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-purple) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 316,
+    "name": "--color-purple-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-purple)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 317,
+    "name": "--color-purple-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-purple) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 318,
+    "name": "--color-pink-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-pink) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 319,
+    "name": "--color-pink-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-pink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 320,
+    "name": "--color-pink-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-pink) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 322,
+    "name": "--color-success-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-success) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 323,
+    "name": "--color-success-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-success)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 324,
+    "name": "--color-success-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-success) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 325,
+    "name": "--color-warning-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-warning) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 326,
+    "name": "--color-warning-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-warning)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 327,
+    "name": "--color-warning-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-warning) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 328,
+    "name": "--color-failure-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-failure) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 329,
+    "name": "--color-failure-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-failure)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 330,
+    "name": "--color-failure-hover",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in oklch, var(--color-failure) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 331,
+    "name": "--color-alert",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-warning)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 332,
+    "name": "--color-alert-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-warning-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 333,
+    "name": "--color-alert-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-warning-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 336,
+    "name": "--color-comment",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 337,
+    "name": "--color-comment-bg",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "oklch(from var(--color-comment) l c h / 0.15)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 338,
+    "name": "--color-comment-ink",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-comment)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 340,
+    "name": "--color-calendar",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 341,
+    "name": "--color-contact",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 342,
+    "name": "--color-canvas",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-amber)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 343,
+    "name": "--color-folder",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 344,
+    "name": "--color-image",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 345,
+    "name": "--color-video",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 346,
+    "name": "--color-write",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 347,
+    "name": "--color-code",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-lime)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 348,
+    "name": "--color-chat",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-cyan)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 350,
+    "name": "--color-brand-claude",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "#D97757"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 351,
+    "name": "--color-html",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-orange)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 352,
+    "name": "--color-note",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 353,
+    "name": "--color-task",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-green)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 354,
+    "name": "--color-snippet",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-note)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 355,
+    "name": "--color-form",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-pink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 356,
+    "name": "--color-communication",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "color-mix(in srgb, var(--color-ink-muted) 70%, var(--color-blue))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 357,
+    "name": "--color-pdf",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-red)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 358,
+    "name": "--color-rss",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 359,
+    "name": "--color-default",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 360,
+    "name": "--color-email",
+    "context": [
+      "[data-invert]"
+    ],
+    "value": "var(--color-communication)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 369,
+    "name": "--color-panel",
+    "context": [
+      ".split-panel-inactive"
+    ],
+    "value": "oklab(\n    from var(--theme-panel, var(--color-surface-1)) calc(l - 0.025) a b\n  )"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 376,
+    "name": "--text-base",
+    "context": [
+      "@theme"
+    ],
+    "value": "0.9375rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 377,
+    "name": "--text-base--line-height",
+    "context": [
+      "@theme"
+    ],
+    "value": "calc(1.5 / 0.9375)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 378,
+    "name": "--text-sm",
+    "context": [
+      "@theme"
+    ],
+    "value": "0.875rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 379,
+    "name": "--text-sm--line-height",
+    "context": [
+      "@theme"
+    ],
+    "value": "calc(1.25 / 0.875)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 382,
+    "name": "--color-*",
+    "context": [
+      "@theme"
+    ],
+    "value": "initial"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 386,
+    "name": "--default-ring-width",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--app-ring-width)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 389,
+    "name": "--color-surface-0",
+    "context": [
+      "@theme"
+    ],
+    "value": "#0e0e0e"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 390,
+    "name": "--color-surface-1",
+    "context": [
+      "@theme"
+    ],
+    "value": "#121212"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 391,
+    "name": "--color-surface-2",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-0) 95%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 392,
+    "name": "--color-surface-3",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-0) 93%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 393,
+    "name": "--color-surface-4",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-0) 91%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 394,
+    "name": "--color-content-0",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(1 0 0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 395,
+    "name": "--color-content-1",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0.83 0 0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 396,
+    "name": "--color-content-2",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0.75 0 0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 397,
+    "name": "--color-content-3",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0.63 0 0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 398,
+    "name": "--color-content-4",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0.55 0 0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 399,
+    "name": "--color-edge",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 400,
+    "name": "--color-edge-muted",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-3)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 401,
+    "name": "--color-accent",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0.7 0.12 250)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 402,
+    "name": "--color-accent-contrast",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0.97 0 0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 403,
+    "name": "--color-accent-contrast-muted",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(from var(--color-accent-contrast) l c h / 0.7)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 404,
+    "name": "--color-red",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(63.7% 0.237 25.331)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 405,
+    "name": "--color-orange",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(70.5% 0.213 47.604)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 406,
+    "name": "--color-amber",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(76.9% 0.188 70.08)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 407,
+    "name": "--color-yellow",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(79.5% 0.184 86.047)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 408,
+    "name": "--color-lime",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(76.8% 0.233 130.85)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 409,
+    "name": "--color-green",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(72.3% 0.219 149.579)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 410,
+    "name": "--color-teal",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(70.4% 0.14 182.503)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 411,
+    "name": "--color-cyan",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(71.5% 0.143 215.221)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 412,
+    "name": "--color-blue",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(62.3% 0.214 259.815)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 413,
+    "name": "--color-violet",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(60.6% 0.25 292.717)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 414,
+    "name": "--color-purple",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(62.7% 0.265 303.9)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 415,
+    "name": "--color-pink",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(65.6% 0.241 354.308)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 419,
+    "name": "--color-surface",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--theme-surface, var(--layer-surface))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 420,
+    "name": "--color-inset",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--theme-inset, var(--layer-inset))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 421,
+    "name": "--color-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 422,
+    "name": "--color-ink-muted",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 423,
+    "name": "--color-ink-subtle",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 424,
+    "name": "--color-ink-disabled",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-3)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 425,
+    "name": "--color-ink-placeholder",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 426,
+    "name": "--color-link",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 427,
+    "name": "--color-link-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 428,
+    "name": "--color-link-visited",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 429,
+    "name": "--color-page",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 430,
+    "name": "--color-panel",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--theme-panel, var(--color-surface-1))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 433,
+    "name": "--color-list-control",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 434,
+    "name": "--color-list-divider",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 4%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 435,
+    "name": "--color-control",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-list-control)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 436,
+    "name": "--control-raised-surface-weight",
+    "context": [
+      "@theme"
+    ],
+    "value": "95%"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 437,
+    "name": "--color-control-raised",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-2) var(--control-raised-surface-weight), var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 438,
+    "name": "--color-edge-frame",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 8%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 439,
+    "name": "--color-edge-button",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 5%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 440,
+    "name": "--color-edge-divider",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-list-divider)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 441,
+    "name": "--color-edge-focus",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 40%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 442,
+    "name": "--color-dialog",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 443,
+    "name": "--color-menu",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 446,
+    "name": "--color-menu-glass",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-menu) 88%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 447,
+    "name": "--color-tooltip",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 448,
+    "name": "--color-toast",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 449,
+    "name": "--color-input",
+    "context": [
+      "@theme"
+    ],
+    "value": "transparent"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 450,
+    "name": "--color-input-focus",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 451,
+    "name": "--color-message",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 452,
+    "name": "--color-composer",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface-2)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 453,
+    "name": "--color-composer-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 454,
+    "name": "--color-composer-placeholder",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-ink-placeholder)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 455,
+    "name": "--color-composer-action",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 456,
+    "name": "--color-composer-action-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-panel)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 457,
+    "name": "--color-code-buffer",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in srgb, var(--color-surface-0) 60%, var(--color-surface-1))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 458,
+    "name": "--color-inline-code",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-ink) 5%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 459,
+    "name": "--color-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 3%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 460,
+    "name": "--color-active",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-content-0) 6%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 461,
+    "name": "--color-selected",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 8%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 462,
+    "name": "--color-success",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-green)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 463,
+    "name": "--color-warning",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-amber)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 464,
+    "name": "--color-failure",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-red)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 465,
+    "name": "--color-priority-urgent",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-orange)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 466,
+    "name": "--color-task-status-not-started",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 467,
+    "name": "--color-task-status-in-progress",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in srgb, var(--color-amber) 80%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 468,
+    "name": "--color-task-status-in-review",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 469,
+    "name": "--color-task-status-completed",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 470,
+    "name": "--color-task-status-canceled",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 471,
+    "name": "--color-chrome",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-3) 98%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 474,
+    "name": "--color-accent-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 8%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 475,
+    "name": "--color-accent-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 476,
+    "name": "--color-accent-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 478,
+    "name": "--color-red-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-red) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 479,
+    "name": "--color-red-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-red)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 480,
+    "name": "--color-red-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-red) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 481,
+    "name": "--color-orange-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-orange) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 482,
+    "name": "--color-orange-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-orange)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 483,
+    "name": "--color-orange-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-orange) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 484,
+    "name": "--color-amber-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-amber) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 487,
+    "name": "--color-amber-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-amber) 60%, var(--color-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 488,
+    "name": "--color-amber-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-amber) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 489,
+    "name": "--color-yellow-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-yellow) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 490,
+    "name": "--color-yellow-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 491,
+    "name": "--color-yellow-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-yellow) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 492,
+    "name": "--color-lime-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-lime) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 493,
+    "name": "--color-lime-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-lime)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 494,
+    "name": "--color-lime-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-lime) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 495,
+    "name": "--color-green-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-green) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 496,
+    "name": "--color-green-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-green)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 497,
+    "name": "--color-green-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-green) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 498,
+    "name": "--color-teal-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-teal) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 499,
+    "name": "--color-teal-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-teal)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 500,
+    "name": "--color-teal-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-teal) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 501,
+    "name": "--color-cyan-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-cyan) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 502,
+    "name": "--color-cyan-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-cyan)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 503,
+    "name": "--color-cyan-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-cyan) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 504,
+    "name": "--color-blue-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-blue) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 505,
+    "name": "--color-blue-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 506,
+    "name": "--color-blue-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-blue) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 507,
+    "name": "--color-violet-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-violet) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 508,
+    "name": "--color-violet-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 509,
+    "name": "--color-violet-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-violet) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 510,
+    "name": "--color-purple-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-purple) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 511,
+    "name": "--color-purple-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-purple)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 512,
+    "name": "--color-purple-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-purple) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 513,
+    "name": "--color-pink-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-pink) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 514,
+    "name": "--color-pink-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-pink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 515,
+    "name": "--color-pink-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-pink) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 517,
+    "name": "--color-success-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-success) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 518,
+    "name": "--color-success-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-success)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 519,
+    "name": "--color-success-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-success) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 520,
+    "name": "--color-warning-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-warning) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 521,
+    "name": "--color-warning-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-warning)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 522,
+    "name": "--color-warning-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-warning) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 523,
+    "name": "--color-failure-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-failure) 15%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 524,
+    "name": "--color-failure-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-failure)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 525,
+    "name": "--color-failure-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-failure) 20%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 526,
+    "name": "--color-alert",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-warning)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 527,
+    "name": "--color-alert-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-warning-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 528,
+    "name": "--color-alert-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-warning-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 533,
+    "name": "--color-thread-rail",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface) 90%, var(--color-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 534,
+    "name": "--color-modal-overlay",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0 0 0 / 0.25)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 535,
+    "name": "--color-drop-shadow",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0.15 0 0 / 0.04)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 540,
+    "name": "--color-avatar-edge",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(0 0 0 / 0.4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 541,
+    "name": "--color-skeleton",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-ink) 10%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 542,
+    "name": "--color-skeleton-sweep",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-ink) 16%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 543,
+    "name": "--color-list-hover",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 544,
+    "name": "--color-list-highlighted",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-active)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 545,
+    "name": "--color-list-selected",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-selected)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 546,
+    "name": "--color-list-selected-highlighted",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in oklch, var(--color-accent) 16%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 549,
+    "name": "--color-ink-extra-muted",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-ink-subtle)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 550,
+    "name": "--color-button",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-surface)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 551,
+    "name": "--color-overlay",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-modal-overlay)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 554,
+    "name": "--color-comment",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 555,
+    "name": "--color-comment-bg",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(from var(--color-comment) l c h / 0.15)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 556,
+    "name": "--color-comment-ink",
+    "context": [
+      "@theme"
+    ],
+    "value": "oklch(from var(--color-comment) var(--theme-comment-ink-lightness, 0.83) c h)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 558,
+    "name": "--color-calendar",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 559,
+    "name": "--color-contact",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 560,
+    "name": "--color-canvas",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-amber)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 561,
+    "name": "--color-folder",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 562,
+    "name": "--color-image",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-yellow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 563,
+    "name": "--color-video",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 564,
+    "name": "--color-write",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 565,
+    "name": "--color-code",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-lime)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 566,
+    "name": "--color-chat",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-cyan)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 568,
+    "name": "--color-brand-claude",
+    "context": [
+      "@theme"
+    ],
+    "value": "#D97757"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 569,
+    "name": "--color-html",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-orange)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 570,
+    "name": "--color-note",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 571,
+    "name": "--color-task",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-green)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 572,
+    "name": "--color-snippet",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-note)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 573,
+    "name": "--color-form",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-pink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 574,
+    "name": "--color-communication",
+    "context": [
+      "@theme"
+    ],
+    "value": "color-mix(in srgb, var(--color-ink-muted) 70%, var(--color-blue))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 575,
+    "name": "--color-pdf",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-red)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 576,
+    "name": "--color-rss",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-blue)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 577,
+    "name": "--color-default",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 578,
+    "name": "--color-email",
+    "context": [
+      "@theme"
+    ],
+    "value": "var(--color-communication)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 586,
+    "name": "--font-sans",
+    "context": [
+      "@theme"
+    ],
+    "value": "-apple-system, BlinkMacSystemFont, \"Inter Variable\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 587,
+    "name": "--font-serif",
+    "context": [
+      "@theme"
+    ],
+    "value": "\"Playfair Display Variable\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 588,
+    "name": "--font-mono",
+    "context": [
+      "@theme"
+    ],
+    "value": "\"Roboto Mono Variable\",  monospace"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 589,
+    "name": "--text-xxs",
+    "context": [
+      "@theme"
+    ],
+    "value": "0.625rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 592,
+    "name": "--animate-slide-in",
+    "context": [
+      "@theme"
+    ],
+    "value": "slideIn 150ms cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 593,
+    "name": "--animate-menu-open",
+    "context": [
+      "@theme"
+    ],
+    "value": "menu-open 120ms cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 594,
+    "name": "--animate-dialog-overlay-open",
+    "context": [
+      "@theme"
+    ],
+    "value": "dialog-overlay-open 120ms ease-out"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 595,
+    "name": "--animate-dialog-content-open",
+    "context": [
+      "@theme"
+    ],
+    "value": "dialog-content-open 160ms cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 596,
+    "name": "--animate-dialog-fullscreen-open",
+    "context": [
+      "@theme"
+    ],
+    "value": "dialog-fullscreen-open 160ms cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 597,
+    "name": "--animate-typing-dot",
+    "context": [
+      "@theme"
+    ],
+    "value": "typing-dot 1s infinite"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 598,
+    "name": "--animate-swipe-out",
+    "context": [
+      "@theme"
+    ],
+    "value": "swipeOut 100ms ease-out"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 599,
+    "name": "--animate-swipe-out-left",
+    "context": [
+      "@theme"
+    ],
+    "value": "swipeOutLeft 100ms ease-out"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 600,
+    "name": "--animate-indeterminate-bar",
+    "context": [
+      "@theme"
+    ],
+    "value": "indeterminate-bar 1.1s ease-in-out infinite"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 601,
+    "name": "--animate-todo-pulse",
+    "context": [
+      "@theme"
+    ],
+    "value": "todo-pulse 1.6s ease-in-out infinite"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 603,
+    "name": "--animate-update-glow",
+    "context": [
+      "@theme"
+    ],
+    "value": "update-glow-spin 8s infinite, update-glow-fade 8s linear infinite"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 604,
+    "name": "--animate-accordion-down",
+    "context": [
+      "@theme"
+    ],
+    "value": "accordion-down 150ms ease-out"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 605,
+    "name": "--animate-accordion-up",
+    "context": [
+      "@theme"
+    ],
+    "value": "accordion-up 150ms ease-out"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 606,
+    "name": "--animate-agent-step-in",
+    "context": [
+      "@theme"
+    ],
+    "value": "agent-step-in 240ms cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 607,
+    "name": "--animate-incoming-call-in",
+    "context": [
+      "@theme"
+    ],
+    "value": "incoming-call-in 280ms cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 628,
+    "name": "--z-index-user-highlight",
+    "context": [
+      "@theme"
+    ],
+    "value": "1"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 629,
+    "name": "--z-index-annotation-layer",
+    "context": [
+      "@theme"
+    ],
+    "value": "2"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 633,
+    "name": "--z-index-split-header-content",
+    "context": [
+      "@theme"
+    ],
+    "value": "3"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 634,
+    "name": "--z-index-placeable",
+    "context": [
+      "@theme"
+    ],
+    "value": "4"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 635,
+    "name": "--z-index-highlight-menu",
+    "context": [
+      "@theme"
+    ],
+    "value": "5"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 636,
+    "name": "--z-index-viewer-definition-lookup",
+    "context": [
+      "@theme"
+    ],
+    "value": "6"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 637,
+    "name": "--z-index-popup-viewer",
+    "context": [
+      "@theme"
+    ],
+    "value": "7"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 638,
+    "name": "--z-index-simple-search",
+    "context": [
+      "@theme"
+    ],
+    "value": "8"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 639,
+    "name": "--z-index-sign-up-banner",
+    "context": [
+      "@theme"
+    ],
+    "value": "18"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 640,
+    "name": "--z-index-viewer-document-loading-spinner",
+    "context": [
+      "@theme"
+    ],
+    "value": "19"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 648,
+    "name": "--z-index-anchored-controls",
+    "context": [
+      "@theme"
+    ],
+    "value": "20"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 649,
+    "name": "--z-index-item-options-menu",
+    "context": [
+      "@theme"
+    ],
+    "value": "22"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 652,
+    "name": "--z-index-mobile-search",
+    "context": [
+      "@theme"
+    ],
+    "value": "23"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 653,
+    "name": "--z-index-mobile-nav-bar",
+    "context": [
+      "@theme"
+    ],
+    "value": "24"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 656,
+    "name": "--z-index-split-panel-chrome",
+    "context": [
+      "@theme"
+    ],
+    "value": "30"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 659,
+    "name": "--z-index-pdf-comments",
+    "context": [
+      "@theme"
+    ],
+    "value": "31"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 663,
+    "name": "--z-index-float",
+    "context": [
+      "@theme"
+    ],
+    "value": "90"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 668,
+    "name": "--z-index-mobile-prompt-region",
+    "context": [
+      "@theme"
+    ],
+    "value": "95"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 672,
+    "name": "--z-index-modal-overlay",
+    "context": [
+      "@theme"
+    ],
+    "value": "100"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 673,
+    "name": "--z-index-modal",
+    "context": [
+      "@theme"
+    ],
+    "value": "110"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 674,
+    "name": "--z-index-modal-content",
+    "context": [
+      "@theme"
+    ],
+    "value": "120"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 676,
+    "name": "--z-index-drag",
+    "context": [
+      "@theme"
+    ],
+    "value": "130"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 679,
+    "name": "--z-index-action-menu",
+    "context": [
+      "@theme"
+    ],
+    "value": "150"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 682,
+    "name": "--z-index-tool-tip",
+    "context": [
+      "@theme"
+    ],
+    "value": "200"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 685,
+    "name": "--z-index-nested-action-menu",
+    "context": [
+      "@theme"
+    ],
+    "value": "205"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 687,
+    "name": "--z-index-custom-cursor-tooltip",
+    "context": [
+      "@theme"
+    ],
+    "value": "210"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 689,
+    "name": "--z-index-toast-region",
+    "context": [
+      "@theme"
+    ],
+    "value": "250"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 692,
+    "name": "--z-index-toast-tooltip",
+    "context": [
+      "@theme"
+    ],
+    "value": "260"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 695,
+    "name": "--shadow-menu",
+    "context": [
+      "@theme"
+    ],
+    "value": "0 8px 24px -16px rgb(0 0 0 / 0.24), 0 2px 8px -6px rgb(0 0 0 / 0.18)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 696,
+    "name": "--shadow-control",
+    "context": [
+      "@theme"
+    ],
+    "value": "0 1px 2px rgb(0 0 0 / 0.12)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 702,
+    "name": "--sidepanel-label-width",
+    "context": [
+      "@theme"
+    ],
+    "value": "5.5rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 710,
+    "name": "--selection-thumb-fill",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "white"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 711,
+    "name": "--selection-thumb-edge",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-border-secondary)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 712,
+    "name": "--selection-thumb-size-sm",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "1rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 713,
+    "name": "--selection-thumb-shadow",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "none"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 714,
+    "name": "--color-priority-urgent",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-orange)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 715,
+    "name": "--color-task-status-not-started",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 716,
+    "name": "--color-task-status-in-progress",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "color-mix(in srgb, var(--color-amber) 80%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 717,
+    "name": "--color-task-status-in-review",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-violet)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 718,
+    "name": "--color-task-status-completed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 719,
+    "name": "--color-task-status-canceled",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 721,
+    "name": "--border-primary",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 16%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 722,
+    "name": "--border-secondary",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 12%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 723,
+    "name": "--border-tertiary",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 724,
+    "name": "--divider",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 4%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 727,
+    "name": "--button-primary-bg",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "white"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 728,
+    "name": "--button-primary-ink",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "black"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 729,
+    "name": "--button-primary-hover",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "color-mix(in srgb, var(--button-primary-bg) 82%, var(--button-primary-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 730,
+    "name": "--button-primary-pressed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "color-mix(in srgb, var(--button-primary-bg) 72%, var(--button-primary-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 731,
+    "name": "--button-accent-bg",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-accent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 732,
+    "name": "--button-accent-ink",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "white"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 733,
+    "name": "--button-accent-state-mix",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "black"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 734,
+    "name": "--button-accent-hover",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "color-mix(in srgb, var(--button-accent-bg) 82%, var(--button-accent-state-mix))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 735,
+    "name": "--button-accent-pressed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "color-mix(in srgb, var(--button-accent-bg) 72%, var(--button-accent-state-mix))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 736,
+    "name": "--button-focus",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--color-edge-focus, var(--color-accent))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 737,
+    "name": "--button-elevated-outline",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--glass-desktop-outline)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 738,
+    "name": "--button-elevated-top-edge",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--glass-desktop-top-edge)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 739,
+    "name": "--button-elevated-inner-edge",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "var(--glass-desktop-inner-edge)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 742,
+    "name": "--button-secondary-face",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "color-mix(in srgb, white 98%, var(--color-accent) 2%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 743,
+    "name": "--button-secondary-bg",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--button-secondary-face) l c h / 4%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 744,
+    "name": "--button-secondary-hover",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--button-secondary-face) l c h / 6%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 745,
+    "name": "--button-secondary-pressed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--button-secondary-face) l c h / 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 746,
+    "name": "--button-outline-hover",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 747,
+    "name": "--button-outline-pressed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 10%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 748,
+    "name": "--button-tertiary-bg",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "transparent"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 749,
+    "name": "--button-tertiary-hover",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 10%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 750,
+    "name": "--button-tertiary-pressed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(1 0 0 / 14%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 752,
+    "name": "--button-danger-bg",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--color-failure) l c h / 10%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 753,
+    "name": "--button-danger-hover",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--color-failure) l c h / 26%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 754,
+    "name": "--button-danger-pressed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--color-failure) l c h / 32%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 755,
+    "name": "--button-success-bg",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--color-success) l c h / 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 756,
+    "name": "--button-success-hover",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--color-success) l c h / 16%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 757,
+    "name": "--button-success-pressed",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(from var(--color-success) l c h / 22%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 760,
+    "name": "--button-shadow",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "0 2px 1px -1px oklch(0 0 0 / 10%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 763,
+    "name": "--color-avatar-edge",
+    "context": [
+      ":root,\n[data-theme-light]"
+    ],
+    "value": "oklch(0 0 0 / 0.4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 769,
+    "name": "--glass-tint",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "var(--color-content-1)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 770,
+    "name": "--glass-shade-color",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "var(--color-surface-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 771,
+    "name": "--glass-shadow-alpha",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "0.55"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 772,
+    "name": "--glass-highlight-base",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "6%"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 773,
+    "name": "--glass-shade-base",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "40%"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 774,
+    "name": "--glass-desktop-outline",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "rgb(0 0 0 / 0.4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 775,
+    "name": "--glass-desktop-inner-edge",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "rgb(255 255 255 / 0.08)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 776,
+    "name": "--glass-desktop-top-edge",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "rgb(255 255 255 / 0.12)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 778,
+    "name": "--glass-desktop-cast-alpha",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "0"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 779,
+    "name": "--elevated-control-scale",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:where(:root)"
+    ],
+    "value": "0.4"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 784,
+    "name": "--color-thread-rail",
+    "context": [
+      ":root,\n[data-theme-light]",
+      "&:is(html):where([data-theme-light='false'])"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface) 70%, var(--color-ink))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 789,
+    "name": "--color-task-status-in-progress",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "color-mix(in srgb, var(--color-amber) 85%, var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 791,
+    "name": "--border-primary",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 16%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 792,
+    "name": "--border-secondary",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 12%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 793,
+    "name": "--border-tertiary",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 794,
+    "name": "--divider",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 4%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 797,
+    "name": "--button-primary-bg",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "black"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 798,
+    "name": "--button-primary-ink",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "white"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 800,
+    "name": "--button-secondary-bg",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "var(--button-secondary-face)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 801,
+    "name": "--button-secondary-hover",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "color-mix(in srgb, var(--button-secondary-face), black 4%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 802,
+    "name": "--button-secondary-pressed",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "color-mix(in srgb, var(--button-secondary-face), black 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 804,
+    "name": "--button-elevated-top-edge",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "transparent"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 805,
+    "name": "--button-elevated-inner-edge",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "transparent"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 806,
+    "name": "--button-outline-hover",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 4%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 807,
+    "name": "--button-outline-pressed",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 808,
+    "name": "--button-tertiary-hover",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 4%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 809,
+    "name": "--button-tertiary-pressed",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(0 0 0 / 8%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 811,
+    "name": "--button-danger-bg",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(from var(--color-failure) l c h / 20%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 812,
+    "name": "--button-success-bg",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(from var(--color-success) l c h / 20%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 813,
+    "name": "--button-success-hover",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(from var(--color-success) l c h / 26%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 814,
+    "name": "--button-success-pressed",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(from var(--color-success) l c h / 32%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 816,
+    "name": "--button-shadow",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "0 2px 1px -1px oklch(0 0 0 / 5%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 819,
+    "name": "--color-avatar-edge",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "oklch(1 0 0 / 0.4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 820,
+    "name": "--color-composer",
+    "context": [
+      "[data-theme-light='true']"
+    ],
+    "value": "var(--color-surface-4)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 824,
+    "name": "--glass-tint",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "white"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 825,
+    "name": "--glass-shade-color",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "var(--color-content-0)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 826,
+    "name": "--glass-shadow-alpha",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "0.28"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 827,
+    "name": "--glass-highlight-base",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "55%"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 828,
+    "name": "--glass-shade-base",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "8%"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 829,
+    "name": "--glass-desktop-outline",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "var(--color-edge-frame)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 830,
+    "name": "--glass-desktop-inner-edge",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "rgb(255 255 255 / 0.6)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 831,
+    "name": "--glass-desktop-top-edge",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "rgb(255 255 255 / 0.9)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 834,
+    "name": "--glass-desktop-cast-alpha",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "var(--glass-shadow-alpha)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 835,
+    "name": "--elevated-control-scale",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)"
+    ],
+    "value": "1"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 838,
+    "name": "--control-raised-surface-weight",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)",
+      "&:not([data-touch-device='true'])"
+    ],
+    "value": "98%"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 839,
+    "name": "--color-control-raised",
+    "context": [
+      "[data-theme-light='true']",
+      "&:is(html)",
+      "&:not([data-touch-device='true'])"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface-2) var(--control-raised-surface-weight), var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 844,
+    "name": "--color-border-primary",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--border-primary)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 845,
+    "name": "--color-border-secondary",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--border-secondary)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 846,
+    "name": "--color-border-tertiary",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--border-tertiary)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 847,
+    "name": "--color-divider",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--divider)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 848,
+    "name": "--color-button-primary-bg",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-primary-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 849,
+    "name": "--color-button-primary-hover",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-primary-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 850,
+    "name": "--color-button-primary-pressed",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-primary-pressed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 851,
+    "name": "--color-button-primary-ink",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-primary-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 852,
+    "name": "--color-button-accent-bg",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-accent-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 853,
+    "name": "--color-button-accent-ink",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-accent-ink)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 854,
+    "name": "--color-button-accent-hover",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-accent-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 855,
+    "name": "--color-button-accent-pressed",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-accent-pressed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 856,
+    "name": "--color-button-secondary-bg",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-secondary-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 857,
+    "name": "--color-button-secondary-hover",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-secondary-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 858,
+    "name": "--color-button-secondary-pressed",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-secondary-pressed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 859,
+    "name": "--color-button-outline-hover",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-outline-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 860,
+    "name": "--color-button-outline-pressed",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-outline-pressed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 861,
+    "name": "--color-button-tertiary-bg",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-tertiary-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 862,
+    "name": "--color-button-tertiary-hover",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-tertiary-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 863,
+    "name": "--color-button-tertiary-pressed",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-tertiary-pressed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 864,
+    "name": "--color-button-danger-bg",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-danger-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 865,
+    "name": "--color-button-danger-hover",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-danger-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 866,
+    "name": "--color-button-danger-pressed",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-danger-pressed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 867,
+    "name": "--color-button-success-bg",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-success-bg)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 868,
+    "name": "--color-button-success-hover",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-success-hover)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 869,
+    "name": "--color-button-success-pressed",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-success-pressed)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 870,
+    "name": "--color-button-focus",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-focus)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 871,
+    "name": "--shadow-button",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "var(--button-shadow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 872,
+    "name": "--spacing-button-control",
+    "context": [
+      "@theme inline"
+    ],
+    "value": "2rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 880,
+    "name": "--font-sans",
+    "context": [
+      "html:lang(ja)"
+    ],
+    "value": "-apple-system, BlinkMacSystemFont, \"Inter Variable\", Roboto, \"Hiragino Sans\", \"Hiragino Kaku Gothic ProN\", \"Yu Gothic UI\", Meiryo, \"Noto Sans CJK JP\", \"Noto Sans JP\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 883,
+    "name": "--font-sans",
+    "context": [
+      "html:lang(ko)"
+    ],
+    "value": "-apple-system, BlinkMacSystemFont, \"Inter Variable\", Roboto, \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 886,
+    "name": "--font-sans",
+    "context": [
+      "html:lang(zh-Hans)"
+    ],
+    "value": "-apple-system, BlinkMacSystemFont, \"Inter Variable\", Roboto, \"PingFang SC\", \"Microsoft YaHei UI\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Noto Sans SC\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 889,
+    "name": "--font-sans",
+    "context": [
+      "html:lang(zh-Hant)"
+    ],
+    "value": "-apple-system, BlinkMacSystemFont, \"Inter Variable\", Roboto, \"PingFang TC\", \"Microsoft JhengHei UI\", \"Microsoft JhengHei\", \"Noto Sans CJK TC\", \"Noto Sans TC\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 892,
+    "name": "--font-sans",
+    "context": [
+      "html:lang(hi)"
+    ],
+    "value": "-apple-system, BlinkMacSystemFont, \"Inter Variable\", Roboto, \"Kohinoor Devanagari\", \"Nirmala UI\", \"Noto Sans Devanagari\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 895,
+    "name": "--font-sans",
+    "context": [
+      "html:lang(th)"
+    ],
+    "value": "-apple-system, BlinkMacSystemFont, \"Inter Variable\", Roboto, Thonburi, \"Leelawadee UI\", \"Noto Sans Thai\", \"Noto Sans Thai UI\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 899,
+    "name": "@custom-variant touch (&:where(html[data-touch-device=\"true\"] *))",
+    "context": [],
+    "value": "@custom-variant touch (&:where(html[data-touch-device=\"true\"] *))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 900,
+    "name": "@custom-variant not-touch (&:where(html:not([data-touch-device=\"true\"]) *))",
+    "context": [],
+    "value": "@custom-variant not-touch (&:where(html:not([data-touch-device=\"true\"]) *))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 902,
+    "name": "@custom-variant keyboard (:where(html:not([data-modality=\"mouse\"]):not([data-modality=\"touch\"])) &)",
+    "context": [],
+    "value": "@custom-variant keyboard (:where(html:not([data-modality=\"mouse\"]):not([data-modality=\"touch\"])) &)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 906,
+    "name": "--sidebar-control-size",
+    "context": [
+      "html[data-touch-device='true']"
+    ],
+    "value": "2.25rem"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 912,
+    "name": "--color-menu-glass",
+    "context": [
+      "html:not([data-touch-device=\"true\"]),\nhtml:not([data-touch-device=\"true\"]) [data-invert]"
+    ],
+    "value": "var(--color-menu)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 915,
+    "name": "@custom-variant mobile",
+    "context": [],
+    "value": "@custom-variant mobile {\n  &:where(html[data-touch-device=\"true\"][data-native-horizontal-size-class=\"compact\"] *) {\n    @slot;\n  }\n  &:where(html[data-touch-device=\"true\"]:not([data-native-horizontal-size-class]) *) {\n    @media (max-width: 639px) {\n      @slot;\n    }\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 930,
+    "name": "@custom-variant light-mode (&:where([data-theme-light=\"true\"] *))",
+    "context": [],
+    "value": "@custom-variant light-mode (&:where([data-theme-light=\"true\"] *))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 931,
+    "name": "@custom-variant dark-mode (&:where([data-theme-light=\"false\"] *))",
+    "context": [],
+    "value": "@custom-variant dark-mode (&:where([data-theme-light=\"false\"] *))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 934,
+    "name": "@custom-variant popup-open (&:where([aria-haspopup]:not([aria-haspopup=\"false\"]))[aria-expanded=\"true\"])",
+    "context": [],
+    "value": "@custom-variant popup-open (&:where([aria-haspopup]:not([aria-haspopup=\"false\"]))[aria-expanded=\"true\"])"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 939,
+    "name": "--shadow-menu",
+    "context": [
+      "html:not([data-touch-device='true'])"
+    ],
+    "value": "0 2px 6px -3px rgb(0 0 0 / 0.12), 0 1px 2px -1px rgb(0 0 0 / 0.08)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 940,
+    "name": "--shadow-control",
+    "context": [
+      "html:not([data-touch-device='true'])"
+    ],
+    "value": "0 1px 2px rgb(0 0 0 / 0.06)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 950,
+    "name": "@utility island",
+    "context": [],
+    "value": "@utility island {\n  /* Both themes share the flat glass edge; light mode keeps a soft cast shadow. */\n  @apply min-h-[40px] min-w-[40px] bg-chrome text-ink glass light-mode:shadow-[0_4px_20px_8px_oklch(0.15_0_0/0.07)];\n\n  --glass-blur: 18px;\n  --glass-saturate: 1.5;\n\n  @variant light-mode {\n    --glass-backdrop: none;\n    --glass-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow),\n      var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 954,
+    "name": "--glass-blur",
+    "context": [
+      "@utility island"
+    ],
+    "value": "18px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 955,
+    "name": "--glass-saturate",
+    "context": [
+      "@utility island"
+    ],
+    "value": "1.5"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 958,
+    "name": "--glass-backdrop",
+    "context": [
+      "@utility island",
+      "@variant light-mode"
+    ],
+    "value": "none"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 959,
+    "name": "--glass-shadow",
+    "context": [
+      "@utility island",
+      "@variant light-mode"
+    ],
+    "value": "var(--tw-inset-shadow), var(--tw-inset-ring-shadow),\n      var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 973,
+    "name": "@utility glass",
+    "context": [],
+    "value": "@utility glass {\n  --glass-rim-background: var(--color-edge-frame);\n  position: relative;\n  /* The masked rim owns the outer edge. Even a transparent border would\n     inset the absolute pseudo-element by a pixel. Override Surface inline\n     borders too, so every glass consumer uses the same border-box geometry. */\n  border-width: 0 !important;\n  /* Standard property only — Lightning CSS adds `-webkit-backdrop-filter`\n     itself when it minifies. Writing the prefix by hand *after* the standard\n     one makes it collapse the pair down to just the prefixed declaration,\n     which Chrome ignores: the glass loses its blur in production builds while\n     still looking right in dev. */\n  --glass-backdrop: blur(var(--glass-blur)) saturate(var(--glass-saturate));\n  --glass-shadow:\n    inset 0 1px 0 color-mix(in oklch, var(--glass-tint) calc(var(--glass-highlight-base) * var(--glass-scale)), transparent),\n    inset 0 -1px 0 color-mix(in oklch, var(--glass-shade-color) calc(var(--glass-shade-base) * var(--glass-scale)), transparent),\n    0 var(--glass-shadow-y) var(--glass-shadow-blur) var(--glass-shadow-spread)\n      oklch(0 0 0 / calc(var(--glass-shadow-alpha) * var(--glass-shadow-scale, var(--glass-scale))));\n  @variant touch {\n    --glass-shadow:\n      0 var(--glass-shadow-y) var(--glass-shadow-blur) var(--glass-shadow-spread)\n        oklch(0 0 0 / calc(var(--glass-shadow-alpha) * var(--glass-shadow-scale, var(--glass-scale))));\n  }\n  backdrop-filter: var(--glass-backdrop);\n  box-shadow: var(--glass-shadow);\n\n  &::after {\n    content: \"\";\n    position: absolute;\n    inset: 0;\n    border-radius: inherit;\n    padding: 1px;\n    background: var(--glass-rim-background);\n    -webkit-mask:\n      linear-gradient(#000 0 0) content-box,\n      linear-gradient(#000 0 0);\n    -webkit-mask-composite: xor;\n    mask:\n      linear-gradient(#000 0 0) content-box,\n      linear-gradient(#000 0 0);\n    mask-composite: exclude;\n    pointer-events: none;\n  }\n\n  --glass-scale: 1;\n  --glass-blur: 6px;\n  --glass-saturate: 1.25;\n  --glass-shadow-y: 14px;\n  --glass-shadow-blur: 32px;\n  --glass-shadow-spread: -22px;\n\n  &:where(html:not([data-touch-device=\"true\"]) *) {\n    @apply elevation-shadow;\n    --elevation-scale: 0.6;\n    --elevation-ambient-shadow: var(--shadow-menu),\n      0 var(--glass-shadow-y) var(--glass-shadow-blur) var(--glass-shadow-spread)\n        oklch(0 0 0 / calc(var(--glass-desktop-cast-alpha) * var(--glass-shadow-scale, var(--glass-scale))));\n    --glass-backdrop: none;\n    --glass-rim-background: none;\n    --glass-shadow: var(--shadow-elevated);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 974,
+    "name": "--glass-rim-background",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "var(--color-edge-frame)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 985,
+    "name": "--glass-backdrop",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "blur(var(--glass-blur)) saturate(var(--glass-saturate))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 986,
+    "name": "--glass-shadow",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "inset 0 1px 0 color-mix(in oklch, var(--glass-tint) calc(var(--glass-highlight-base) * var(--glass-scale)), transparent),\n    inset 0 -1px 0 color-mix(in oklch, var(--glass-shade-color) calc(var(--glass-shade-base) * var(--glass-scale)), transparent),\n    0 var(--glass-shadow-y) var(--glass-shadow-blur) var(--glass-shadow-spread)\n      oklch(0 0 0 / calc(var(--glass-shadow-alpha) * var(--glass-shadow-scale, var(--glass-scale))))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 992,
+    "name": "--glass-shadow",
+    "context": [
+      "@utility glass",
+      "@variant touch"
+    ],
+    "value": "0 var(--glass-shadow-y) var(--glass-shadow-blur) var(--glass-shadow-spread)\n        oklch(0 0 0 / calc(var(--glass-shadow-alpha) * var(--glass-shadow-scale, var(--glass-scale))))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1017,
+    "name": "--glass-scale",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "1"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1018,
+    "name": "--glass-blur",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "6px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1019,
+    "name": "--glass-saturate",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "1.25"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1020,
+    "name": "--glass-shadow-y",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "14px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1021,
+    "name": "--glass-shadow-blur",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "32px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1022,
+    "name": "--glass-shadow-spread",
+    "context": [
+      "@utility glass"
+    ],
+    "value": "-22px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1026,
+    "name": "--elevation-scale",
+    "context": [
+      "@utility glass",
+      "&:where(html:not([data-touch-device=\"true\"]) *)"
+    ],
+    "value": "0.6"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1027,
+    "name": "--elevation-ambient-shadow",
+    "context": [
+      "@utility glass",
+      "&:where(html:not([data-touch-device=\"true\"]) *)"
+    ],
+    "value": "var(--shadow-menu),\n      0 var(--glass-shadow-y) var(--glass-shadow-blur) var(--glass-shadow-spread)\n        oklch(0 0 0 / calc(var(--glass-desktop-cast-alpha) * var(--glass-shadow-scale, var(--glass-scale))))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1030,
+    "name": "--glass-backdrop",
+    "context": [
+      "@utility glass",
+      "&:where(html:not([data-touch-device=\"true\"]) *)"
+    ],
+    "value": "none"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1031,
+    "name": "--glass-rim-background",
+    "context": [
+      "@utility glass",
+      "&:where(html:not([data-touch-device=\"true\"]) *)"
+    ],
+    "value": "none"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1032,
+    "name": "--glass-shadow",
+    "context": [
+      "@utility glass",
+      "&:where(html:not([data-touch-device=\"true\"]) *)"
+    ],
+    "value": "var(--shadow-elevated)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1038,
+    "name": "@utility elevation-shadow",
+    "context": [],
+    "value": "@utility elevation-shadow {\n  --shadow-elevated:\n    0 0 0 calc(1px * var(--elevation-scale, 1)) color-mix(in srgb, var(--glass-desktop-outline) calc(100% * var(--elevation-scale, 1)), transparent),\n    inset 0 calc(1px * var(--elevation-scale, 1)) 0 color-mix(in srgb, var(--glass-desktop-top-edge) calc(100% * var(--elevation-scale, 1)), transparent),\n    inset 0 0 0 calc(1px * var(--elevation-scale, 1)) color-mix(in srgb, var(--glass-desktop-inner-edge) calc(100% * var(--elevation-scale, 1)), transparent),\n    var(--elevation-ambient-shadow, var(--shadow-menu));\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1039,
+    "name": "--shadow-elevated",
+    "context": [
+      "@utility elevation-shadow"
+    ],
+    "value": "0 0 0 calc(1px * var(--elevation-scale, 1)) color-mix(in srgb, var(--glass-desktop-outline) calc(100% * var(--elevation-scale, 1)), transparent),\n    inset 0 calc(1px * var(--elevation-scale, 1)) 0 color-mix(in srgb, var(--glass-desktop-top-edge) calc(100% * var(--elevation-scale, 1)), transparent),\n    inset 0 0 0 calc(1px * var(--elevation-scale, 1)) color-mix(in srgb, var(--glass-desktop-inner-edge) calc(100% * var(--elevation-scale, 1)), transparent),\n    var(--elevation-ambient-shadow, var(--shadow-menu))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1049,
+    "name": "@utility elevated",
+    "context": [],
+    "value": "@utility elevated {\n  @apply elevation-shadow border-transparent shadow-(--shadow-elevated);\n  --elevation-scale: var(--elevated-control-scale);\n  --elevation-ambient-shadow: var(--shadow-control);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1051,
+    "name": "--elevation-scale",
+    "context": [
+      "@utility elevated"
+    ],
+    "value": "var(--elevated-control-scale)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1052,
+    "name": "--elevation-ambient-shadow",
+    "context": [
+      "@utility elevated"
+    ],
+    "value": "var(--shadow-control)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1056,
+    "name": "@utility button-elevated",
+    "context": [],
+    "value": "@utility button-elevated {\n  @apply elevated;\n  --glass-desktop-outline: var(--button-elevated-outline);\n  --glass-desktop-top-edge: var(--button-elevated-top-edge);\n  --glass-desktop-inner-edge: var(--button-elevated-inner-edge);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1058,
+    "name": "--glass-desktop-outline",
+    "context": [
+      "@utility button-elevated"
+    ],
+    "value": "var(--button-elevated-outline)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1059,
+    "name": "--glass-desktop-top-edge",
+    "context": [
+      "@utility button-elevated"
+    ],
+    "value": "var(--button-elevated-top-edge)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1060,
+    "name": "--glass-desktop-inner-edge",
+    "context": [
+      "@utility button-elevated"
+    ],
+    "value": "var(--button-elevated-inner-edge)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1072,
+    "name": "@utility scrim-glass",
+    "context": [],
+    "value": "@utility scrim-glass {\n  background-color: oklch(0 0 0 / 0.1);\n  backdrop-filter: blur(2px) saturate(1.05);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1079,
+    "name": "@utility mobile-sheet",
+    "context": [],
+    "value": "@utility mobile-sheet {\n  --mobile-sheet-radius: clamp(36px, 11.2vmin, 48px);\n  --mobile-sheet-safe-padding: max(0px, calc(var(--safe-bottom, 0px) - 8px));\n  border-radius: var(--mobile-sheet-radius);\n\n  @supports (corner-shape: superellipse(1.25)) {\n    corner-shape: superellipse(1.25);\n\n    &::after {\n      corner-shape: inherit;\n    }\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1080,
+    "name": "--mobile-sheet-radius",
+    "context": [
+      "@utility mobile-sheet"
+    ],
+    "value": "clamp(36px, 11.2vmin, 48px)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1081,
+    "name": "--mobile-sheet-safe-padding",
+    "context": [
+      "@utility mobile-sheet"
+    ],
+    "value": "max(0px, calc(var(--safe-bottom, 0px) - 8px))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1093,
+    "name": "@utility mobile-sheet-open-animation",
+    "context": [],
+    "value": "@utility mobile-sheet-open-animation {\n  animation: mobile-sheet-in 340ms cubic-bezier(0.22, 1, 0.36, 1) both;\n\n  @media (prefers-reduced-motion: reduce) {\n    animation: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1101,
+    "name": "@keyframes mobile-sheet-in",
+    "context": [],
+    "value": "@keyframes mobile-sheet-in {\n  from { transform: translateY(100%); opacity: 0; }\n  to { transform: translateY(0); opacity: 1; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1106,
+    "name": "@utility glass-none",
+    "context": [],
+    "value": "@utility glass-none {\n  --glass-backdrop: none;\n  --glass-shadow: none;\n  backdrop-filter: none;\n  box-shadow: none;\n  &::after {\n    content: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1107,
+    "name": "--glass-backdrop",
+    "context": [
+      "@utility glass-none"
+    ],
+    "value": "none"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1108,
+    "name": "--glass-shadow",
+    "context": [
+      "@utility glass-none"
+    ],
+    "value": "none"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1118,
+    "name": "@utility glass-input",
+    "context": [],
+    "value": "@utility glass-input {\n  @apply glass;\n  --glass-shadow-y: 10px;\n  --glass-shadow-blur: 40px;\n  --glass-shadow-spread: -8px;\n  --glass-shadow-scale: 0.5;\n\n  @variant not-touch {\n    --color-control: var(--color-control-raised);\n    --color-input: var(--color-control-raised);\n    --color-input-focus: var(--color-control-raised);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1120,
+    "name": "--glass-shadow-y",
+    "context": [
+      "@utility glass-input"
+    ],
+    "value": "10px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1121,
+    "name": "--glass-shadow-blur",
+    "context": [
+      "@utility glass-input"
+    ],
+    "value": "40px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1122,
+    "name": "--glass-shadow-spread",
+    "context": [
+      "@utility glass-input"
+    ],
+    "value": "-8px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1123,
+    "name": "--glass-shadow-scale",
+    "context": [
+      "@utility glass-input"
+    ],
+    "value": "0.5"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1126,
+    "name": "--color-control",
+    "context": [
+      "@utility glass-input",
+      "@variant not-touch"
+    ],
+    "value": "var(--color-control-raised)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1127,
+    "name": "--color-input",
+    "context": [
+      "@utility glass-input",
+      "@variant not-touch"
+    ],
+    "value": "var(--color-control-raised)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1128,
+    "name": "--color-input-focus",
+    "context": [
+      "@utility glass-input",
+      "@variant not-touch"
+    ],
+    "value": "var(--color-control-raised)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1135,
+    "name": "@utility menu-row-icon",
+    "context": [],
+    "value": "@utility menu-row-icon {\n  &:where(html:not([data-touch-device=\"true\"]) *) > svg:first-child {\n    width: 0.875rem;\n    height: 0.875rem;\n    margin-inline: 1px;\n  }\n  &:where(html:not([data-touch-device=\"true\"]) *) > [data-copy-feedback-root]:first-child {\n    margin-inline: 1px;\n  }\n  &:where(html:not([data-touch-device=\"true\"]) *) > [data-copy-feedback-root]:first-child > span > svg {\n    width: 0.875rem;\n    height: 0.875rem;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1153,
+    "name": "@utility menu-surface",
+    "context": [],
+    "value": "@utility menu-surface {\n  @apply glass relative min-h-0 rounded-xl text-ink;\n  --color-surface: var(--color-menu);\n\n  &:where([data-layer], [data-layer] *) {\n    --color-surface: var(--theme-surface, var(--layer-surface));\n  }\n\n  --color-menu-glass: color-mix(in oklch, var(--color-surface) 88%, transparent);\n  --color-control-raised: color-mix(in oklch, var(--color-surface) var(--control-raised-surface-weight), var(--color-content-0));\n  background-color: var(--color-menu-glass);\n\n  @variant not-touch {\n    --color-menu-glass: var(--color-surface);\n    --color-control: var(--color-control-raised);\n    --color-input: var(--color-control-raised);\n    --color-input-focus: var(--color-control-raised);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1155,
+    "name": "--color-surface",
+    "context": [
+      "@utility menu-surface"
+    ],
+    "value": "var(--color-menu)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1158,
+    "name": "--color-surface",
+    "context": [
+      "@utility menu-surface",
+      "&:where([data-layer], [data-layer] *)"
+    ],
+    "value": "var(--theme-surface, var(--layer-surface))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1161,
+    "name": "--color-menu-glass",
+    "context": [
+      "@utility menu-surface"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface) 88%, transparent)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1162,
+    "name": "--color-control-raised",
+    "context": [
+      "@utility menu-surface"
+    ],
+    "value": "color-mix(in oklch, var(--color-surface) var(--control-raised-surface-weight), var(--color-content-0))"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1166,
+    "name": "--color-menu-glass",
+    "context": [
+      "@utility menu-surface",
+      "@variant not-touch"
+    ],
+    "value": "var(--color-surface)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1167,
+    "name": "--color-control",
+    "context": [
+      "@utility menu-surface",
+      "@variant not-touch"
+    ],
+    "value": "var(--color-control-raised)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1168,
+    "name": "--color-input",
+    "context": [
+      "@utility menu-surface",
+      "@variant not-touch"
+    ],
+    "value": "var(--color-control-raised)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1169,
+    "name": "--color-input-focus",
+    "context": [
+      "@utility menu-surface",
+      "@variant not-touch"
+    ],
+    "value": "var(--color-control-raised)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1174,
+    "name": "@utility composer-shadow",
+    "context": [],
+    "value": "@utility composer-shadow {\n  box-shadow: 0 0 0 1px var(--color-drop-shadow),\n    0 2px 8px 0 var(--color-drop-shadow),\n    0 4px 80px 8px color-mix(in srgb, var(--color-drop-shadow) 60%, transparent);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1181,
+    "name": "@utility elevated-surface",
+    "context": [],
+    "value": "@utility elevated-surface {\n  @apply glass-input;\n  border-radius: 24px;\n  background-color: var(--color-dialog);\n  color: var(--color-ink);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1189,
+    "name": "--glass-shadow-y",
+    "context": [
+      "html[data-theme-light='true'] :is(.glass-input, .elevated-surface)"
+    ],
+    "value": "4px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1190,
+    "name": "--glass-shadow-blur",
+    "context": [
+      "html[data-theme-light='true'] :is(.glass-input, .elevated-surface)"
+    ],
+    "value": "16px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1191,
+    "name": "--glass-shadow-spread",
+    "context": [
+      "html[data-theme-light='true'] :is(.glass-input, .elevated-surface)"
+    ],
+    "value": "-10px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1192,
+    "name": "--glass-shadow-scale",
+    "context": [
+      "html[data-theme-light='true'] :is(.glass-input, .elevated-surface)"
+    ],
+    "value": "0.18"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1205,
+    "name": "@utility avatar-edge",
+    "context": [],
+    "value": "@utility avatar-edge {\n  outline: 1px solid var(--color-avatar-edge);\n  outline-offset: -1px;\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1285,
+    "name": "@keyframes magic-chip-shimmer",
+    "context": [],
+    "value": "@keyframes magic-chip-shimmer {\n  0% {\n    background-position: 100% 0;\n  }\n  60%,\n  100% {\n    background-position: 0% 0;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1322,
+    "name": "@keyframes agent-working-dot",
+    "context": [],
+    "value": "@keyframes agent-working-dot {\n  0%,\n  70%,\n  100% {\n    opacity: 0.15;\n  }\n  35% {\n    opacity: 1;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1339,
+    "name": "@keyframes agent-working-twirl",
+    "context": [],
+    "value": "@keyframes agent-working-twirl {\n  0%,\n  8.5% {\n    transform: rotate(0deg);\n  }\n  12.5%,\n  21% {\n    transform: rotate(45deg);\n  }\n  25%,\n  33.5% {\n    transform: rotate(90deg);\n  }\n  37.5%,\n  46% {\n    transform: rotate(135deg);\n  }\n  50%,\n  58.5% {\n    transform: rotate(180deg);\n  }\n  62.5%,\n  71% {\n    transform: rotate(225deg);\n  }\n  75%,\n  83.5% {\n    transform: rotate(270deg);\n  }\n  87.5%,\n  96% {\n    transform: rotate(315deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1393,
+    "name": "@keyframes agent-step-in",
+    "context": [],
+    "value": "@keyframes agent-step-in {\n  from {\n    opacity: 0;\n    transform: translateY(60%);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1406,
+    "name": "@utility skeleton",
+    "context": [],
+    "value": "@utility skeleton {\n  background: linear-gradient(\n      90deg,\n      var(--color-skeleton) 40%,\n      var(--color-skeleton-sweep) 50%,\n      var(--color-skeleton) 60%\n    )\n    0 0 / 200vw 100% fixed;\n  animation: skeleton-sweep var(--skeleton-duration) linear infinite;\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1417,
+    "name": "@keyframes skeleton-sweep",
+    "context": [],
+    "value": "@keyframes skeleton-sweep {\n  from { background-position: 100vw 0; }\n  to   { background-position: -100vw 0; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1424,
+    "name": "@utility skeleton-reveal",
+    "context": [],
+    "value": "@utility skeleton-reveal {\n  animation: skeleton-reveal var(--skeleton-fade) var(--skeleton-delay) both;\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1428,
+    "name": "@keyframes skeleton-reveal",
+    "context": [],
+    "value": "@keyframes skeleton-reveal {\n  from { visibility: hidden; opacity: 0; }\n  to   { visibility: visible; opacity: 1; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1453,
+    "name": "@keyframes slideIn",
+    "context": [],
+    "value": "@keyframes slideIn {\n  from { transform: translateX(calc(100% + 16px)); }\n  to   { transform: translateX(0                ); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1458,
+    "name": "@keyframes swipeOut",
+    "context": [],
+    "value": "@keyframes swipeOut {\n  from { transform: translateX(var(--kb-toast-swipe-end-x)); }\n  to   { transform: translateX(calc(100% + 16px))          ; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1463,
+    "name": "@keyframes swipeOutLeft",
+    "context": [],
+    "value": "@keyframes swipeOutLeft {\n  from { transform: translateX(var(--kb-toast-swipe-end-x)); }\n  /* Fade as well as slide: the mobile region is centered, so a leftward exit\n     can travel over page content instead of off-screen (e.g. on a tablet). */\n  to   { transform: translateX(calc(-100% - 16px)); opacity: 0; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1470,
+    "name": "@keyframes menu-open",
+    "context": [],
+    "value": "@keyframes menu-open {\n  from {\n    opacity: 0;\n    transform: translateY(-2px) scale(0.96);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0) scale(1);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1481,
+    "name": "@keyframes dialog-overlay-open",
+    "context": [],
+    "value": "@keyframes dialog-overlay-open {\n  from { opacity: 0; }\n  to   { opacity: 1; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1486,
+    "name": "@keyframes dialog-content-open",
+    "context": [],
+    "value": "@keyframes dialog-content-open {\n  from {\n    opacity: 0;\n    transform: translateY(4px) scale(0.98);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0) scale(1);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1497,
+    "name": "@keyframes dialog-fullscreen-open",
+    "context": [],
+    "value": "@keyframes dialog-fullscreen-open {\n  from {\n    opacity: 0;\n    transform: translateY(6px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1508,
+    "name": "@keyframes accordion-down",
+    "context": [],
+    "value": "@keyframes accordion-down {\n  from { height: 0; }\n  to   { height: var(--kb-accordion-content-height); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1513,
+    "name": "@keyframes accordion-up",
+    "context": [],
+    "value": "@keyframes accordion-up {\n  from { height: var(--kb-accordion-content-height); }\n  to   { height: 0; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1519,
+    "name": "@keyframes gantt-scene-close",
+    "context": [],
+    "value": "@keyframes gantt-scene-close {\n  from,\n  to {\n    left: var(--gantt-closing-inset);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1526,
+    "name": "@keyframes typing-dot",
+    "context": [],
+    "value": "@keyframes typing-dot {\n  0%   { transform: scale(1)   translateY(0   ); }\n  50%  { transform: scale(1.5) translateY(-2px); }\n  100% { transform: scale(1)   translateY(0   ); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1532,
+    "name": "@keyframes indeterminate-bar",
+    "context": [],
+    "value": "@keyframes indeterminate-bar {\n  0%   { transform: translateX(-100%); }\n  100% { transform: translateX(350%); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1539,
+    "name": "@keyframes update-glow-spin",
+    "context": [],
+    "value": "@keyframes update-glow-spin {\n  0%        { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }\n  35%, 100% { transform: rotate(720deg); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1544,
+    "name": "@keyframes update-glow-fade",
+    "context": [],
+    "value": "@keyframes update-glow-fade {\n  0%        { opacity: 0; }\n  3%, 31%   { opacity: 1; }\n  35%, 100% { opacity: 0; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1550,
+    "name": "@keyframes todo-pulse",
+    "context": [],
+    "value": "@keyframes todo-pulse {\n  0%, 100% { transform: scale(1);   opacity: 1;   }\n  50%      { transform: scale(0.6); opacity: 0.5; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1556,
+    "name": "@keyframes incoming-call-in",
+    "context": [],
+    "value": "@keyframes incoming-call-in {\n  from {\n    opacity: 0;\n    transform: translateY(-12px) scale(0.98);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0) scale(1);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1567,
+    "name": "@keyframes incoming-call-shake",
+    "context": [],
+    "value": "@keyframes incoming-call-shake {\n  0%, 60%, 100% { transform: rotate(0); }\n  10%, 30%, 50% { transform: rotate(-12deg); }\n  20%, 40%      { transform: rotate(12deg); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1585,
+    "name": "@utility cursor-pointer",
+    "context": [],
+    "value": "@utility cursor-pointer {\n  cursor: default;\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1594,
+    "name": "@utility pattern-*",
+    "context": [],
+    "value": "@utility pattern-* {\n  --pattern-color: --value(--color-*);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1595,
+    "name": "--pattern-color",
+    "context": [
+      "@utility pattern-*"
+    ],
+    "value": "--value(--color-*)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1603,
+    "name": "@utility overlay-*",
+    "context": [],
+    "value": "@utility overlay-* {\n  --tw-overlay: --value(--color-*, [color], [*]);\n  background-image: linear-gradient(var(--tw-overlay), var(--tw-overlay));\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1604,
+    "name": "--tw-overlay",
+    "context": [
+      "@utility overlay-*"
+    ],
+    "value": "--value(--color-*, [color], [*])"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1609,
+    "name": "@utility pattern-diagonal-*",
+    "context": [],
+    "value": "@utility pattern-diagonal-* {\n  background-size: --value(integer)px --value(integer)px;\n  background-image: linear-gradient(\n    -45deg,\n    transparent 10%,\n    var(--pattern-color) 10%,\n    var(--pattern-color) 20%,\n    transparent 20%,\n    transparent 60%,\n    var(--pattern-color) 60%,\n    var(--pattern-color) 70%,\n    transparent 70%,\n    transparent\n  );\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1625,
+    "name": "@utility optical-*",
+    "context": [],
+    "value": "@utility optical-* {\n  font-optical-sizing: none;\n  font-variation-settings: \"opsz\" --value(integer);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1630,
+    "name": "@utility optical-auto",
+    "context": [],
+    "value": "@utility optical-auto {\n  font-variation-settings: unset;\n  font-optical-sizing: auto;\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1639,
+    "name": "@utility border",
+    "context": [],
+    "value": "@utility border {\n  border-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1642,
+    "name": "@utility border-x",
+    "context": [],
+    "value": "@utility border-x {\n  border-inline-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1645,
+    "name": "@utility border-y",
+    "context": [],
+    "value": "@utility border-y {\n  border-block-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1648,
+    "name": "@utility border-s",
+    "context": [],
+    "value": "@utility border-s {\n  border-inline-start-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1651,
+    "name": "@utility border-e",
+    "context": [],
+    "value": "@utility border-e {\n  border-inline-end-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1654,
+    "name": "@utility border-t",
+    "context": [],
+    "value": "@utility border-t {\n  border-top-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1657,
+    "name": "@utility border-r",
+    "context": [],
+    "value": "@utility border-r {\n  border-right-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1660,
+    "name": "@utility border-b",
+    "context": [],
+    "value": "@utility border-b {\n  border-bottom-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1663,
+    "name": "@utility border-l",
+    "context": [],
+    "value": "@utility border-l {\n  border-left-width: var(--app-border-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1667,
+    "name": "@utility hover-transition-bg",
+    "context": [],
+    "value": "@utility hover-transition-bg {\n  transition: none;\n  &:hover { transition: none; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1672,
+    "name": "@utility hover-transition-border",
+    "context": [],
+    "value": "@utility hover-transition-border {\n  transition: none;\n  &:hover { transition: none; }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1677,
+    "name": "@utility scrollbar-hidden",
+    "context": [],
+    "value": "@utility scrollbar-hidden {\n  -ms-overflow-style: none;\n  scrollbar-width: none;\n  &::-webkit-scrollbar {\n    display: none;\n    height: 0;\n    width: 0;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1689,
+    "name": "@utility settings-input",
+    "context": [],
+    "value": "@utility settings-input {\n  /* Matches a md `Input` on desktop; touch keeps its taller field. */\n  @apply h-9 not-touch:h-8 px-3 rounded-full border border-edge-frame bg-control not-touch:elevated text-base text-ink outline-none transition-colors duration-120 motion-reduce:transition-none;\n  &:is(textarea) {\n    @apply rounded-xl;\n  }\n  /* Matches the composer/chat placeholder token so hint text reads the same\n     faintness everywhere, rather than settings sitting more prominent. */\n  &::placeholder {\n    @apply text-ink-placeholder;\n  }\n  &:focus-visible {\n    @apply ring-2 ring-edge-muted;\n  }\n  /* State styling owned by the utility so call sites toggle an attribute instead\n     of fighting the border/text classes. `aria-invalid` after `:focus` so the\n     error border wins even while focused; `:disabled` reads as a muted field. */\n  &[aria-invalid=\"true\"] {\n    @apply border-failure;\n  }\n  &:disabled {\n    @apply text-ink-muted opacity-70;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1717,
+    "name": "@utility settings-row-dividers",
+    "context": [],
+    "value": "@utility settings-row-dividers {\n  & > *:not(:last-child) {\n    position: relative;\n    &::after {\n      content: \"\";\n      position: absolute;\n      inset-inline: calc(var(--spacing) * 6);\n      bottom: 0;\n      height: 1px;\n      background-color: var(--color-edge-divider);\n      pointer-events: none;\n    }\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1734,
+    "name": "@utility settings-row-divider",
+    "context": [],
+    "value": "@utility settings-row-divider {\n  position: relative;\n  &::after {\n    content: \"\";\n    position: absolute;\n    inset-inline: calc(var(--spacing) * 6);\n    bottom: 0;\n    height: 1px;\n    background-color: var(--color-edge-divider);\n    pointer-events: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1747,
+    "name": "@utility no-select-children",
+    "context": [],
+    "value": "@utility no-select-children {\n  * {\n    user-select: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1753,
+    "name": "@utility select-children",
+    "context": [],
+    "value": "@utility select-children {\n  * {\n    user-select: text;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1759,
+    "name": "@utility bg-modal-overlay",
+    "context": [],
+    "value": "@utility bg-modal-overlay {\n  --pattern-color: color-mix(in srgb, var(--color-overlay), var(--color-ink) 2%);\n  background-color: var(--color-overlay);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1760,
+    "name": "--pattern-color",
+    "context": [
+      "@utility bg-modal-overlay"
+    ],
+    "value": "color-mix(in srgb, var(--color-overlay), var(--color-ink) 2%)"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1764,
+    "name": "@utility portal-scope",
+    "context": [],
+    "value": "@utility portal-scope {\n  --documentation: \"Set this element as a bounding scope for the ScopedPortal component\";\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1765,
+    "name": "--documentation",
+    "context": [
+      "@utility portal-scope"
+    ],
+    "value": "\"Set this element as a bounding scope for the ScopedPortal component\""
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1768,
+    "name": "@utility menu-open-animation",
+    "context": [],
+    "value": "@utility menu-open-animation {\n  transform-origin: var(--kb-popper-content-transform-origin, top center);\n  animation: var(--animate-menu-open);\n\n  /* A menu closed before its open animation started would otherwise stay\n     mounted until that animation ended, the page inert under it. */\n  &[data-closed] {\n    animation: none;\n  }\n\n  @media (prefers-reduced-motion: reduce) {\n    animation: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1783,
+    "name": "@utility dialog-overlay-open-animation",
+    "context": [],
+    "value": "@utility dialog-overlay-open-animation {\n  animation: var(--animate-dialog-overlay-open);\n\n  /* Closed before its open animation started, the dialog would otherwise\n     stay mounted until that animation ended, the page inert under it. */\n  &[data-closed] {\n    animation: none;\n  }\n\n  @media (prefers-reduced-motion: reduce) {\n    animation: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1797,
+    "name": "@utility dialog-content-open-animation",
+    "context": [],
+    "value": "@utility dialog-content-open-animation {\n  transform-origin: center;\n  animation: var(--animate-dialog-content-open);\n\n  /* Closed before its open animation started, the dialog would otherwise\n     stay mounted until that animation ended, the page inert under it. */\n  &[data-closed] {\n    animation: none;\n  }\n\n  @media (prefers-reduced-motion: reduce) {\n    animation: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1812,
+    "name": "@utility dialog-fullscreen-open-animation",
+    "context": [],
+    "value": "@utility dialog-fullscreen-open-animation {\n  animation: var(--animate-dialog-fullscreen-open);\n\n  /* Closed before its open animation started, the dialog would otherwise\n     stay mounted until that animation ended, the page inert under it. */\n  &[data-closed] {\n    animation: none;\n  }\n\n  @media (prefers-reduced-motion: reduce) {\n    animation: none;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1826,
+    "name": "@utility macro-message-width",
+    "context": [],
+    "value": "@utility macro-message-width {\n  max-width: 100%;\n  width: 100%;\n  @media (min-width: 640px) {\n    max-width: 920px;\n    min-width: 250px;\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1835,
+    "name": "@utility channel-rail-left",
+    "context": [],
+    "value": "@utility channel-rail-left {\n  border-left-style: solid;\n  border-left-width: var(--channel-rail-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1840,
+    "name": "@utility channel-rail-bottom",
+    "context": [],
+    "value": "@utility channel-rail-bottom {\n  border-bottom-style: solid;\n  border-bottom-width: var(--channel-rail-width);\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1845,
+    "name": "@utility macro-message-padding",
+    "context": [],
+    "value": "@utility macro-message-padding {\n  @container (width < 936px) { padding-inline: calc(var(--spacing) * 4); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1849,
+    "name": "@utility macro-message-margin",
+    "context": [],
+    "value": "@utility macro-message-margin {\n  @container (width < 936px) { margin-inline: calc(var(--spacing) * 4); }\n  @container (width < 640px) { margin-inline: calc(var(--spacing) * 2); }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1859,
+    "name": "--thread-shift",
+    "context": [
+      "@media (min-width: 640px)",
+      ":root"
+    ],
+    "value": "40px"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1869,
+    "name": "@keyframes float-region-in",
+    "context": [],
+    "value": "@keyframes float-region-in {\n  from {\n    opacity: 0;\n    transform: translateY(8px);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1932,
+    "name": "@keyframes targeted-message-accent-fade-out",
+    "context": [],
+    "value": "@keyframes targeted-message-accent-fade-out {\n  from {\n    background-color: oklch(from var(--color-accent) l c h / 30%);\n    border-radius: var(--radius-sm);\n  }\n  to {\n    background-color: oklch(from var(--color-accent) l c h / 0%);\n    border-radius: var(--radius-sm);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1943,
+    "name": "@keyframes targeted-message-accent-fade-out-selected",
+    "context": [],
+    "value": "@keyframes targeted-message-accent-fade-out-selected {\n  from {\n    background-color: oklch(from var(--color-accent) l c h / 40%);\n    border-radius: var(--radius-sm);\n  }\n  to {\n    background-color: var(--color-active);\n    border-radius: var(--radius-sm);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 1954,
+    "name": "@keyframes long-press-message-highlight",
+    "context": [],
+    "value": "@keyframes long-press-message-highlight {\n  from {\n    background-color: oklch(from var(--color-active) l c h / 0%);\n    border-radius: var(--radius-sm);\n  }\n  to {\n    background-color: oklch(from var(--color-active) l c h);\n    border-radius: var(--radius-sm);\n  }\n}"
+  },
+  {
+    "path": "apps/web/src/index.css",
+    "line": 2054,
+    "name": "@keyframes empty-state-rise",
+    "context": [],
+    "value": "@keyframes empty-state-rise {\n  from {\n    transform: perspective(620px) rotateX(15deg) translateY(9px) scale(0.97);\n  }\n  to {\n    transform: perspective(620px) rotateX(0deg) translateY(0) scale(1);\n  }\n}"
+  }
+]
